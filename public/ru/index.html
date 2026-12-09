@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>songkim’s 엄마식당 · Управление рестораном в одной программе, сделанной для мамы</title>
+<meta name="description" content="Заказы, кухня, персонал, склад и выручка в одном месте. Бесплатная программа с открытым кодом для ресторанов, без абонплаты и без штрафа за расторжение.">
+<meta name="theme-color" content="#fff8ee">
+<meta name="author" content="songkim">
+<!-- 이 파일은 i18n/build.py 가 만든다. 직접 고치지 말고 i18n/template.html 과 i18n/<언어>.json 을 고친 뒤 다시 만든다. -->
+<!-- 공유 미리보기. 도메인이 정해지면 og:image 를 https://도메인/... 전체 주소로 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="songkim’s 엄마식당">
+<meta property="og:title" content="songkim’s 엄마식당 · Бесплатное управление рестораном с открытым кодом">
+<meta property="og:description" content="Система «всё в одном», сделанная для мамы. Теперь с открытым кодом, для всех.">
+<meta property="og:image" content="../og-songkims.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="zh" href="../zh/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="bn" href="../bn/">
+<link rel="alternate" hreflang="ur" href="../ur/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" href="../mark-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../mark-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="110" height="40"></a>
+    <nav aria-label="Разделы">
+      <a href="#allinone">Возможности</a>
+      <a href="#price">Цена</a>
+      <a href="#devices">Устройства</a>
+      <details class="lang"><summary aria-label="Сменить язык"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Русский</span></summary><ul><li><a href="../" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../zh/" hreflang="zh" lang="zh">中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru" aria-current="page">Русский</a></li><li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../bn/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="../ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
+      <a class="nav-cta" href="#start">Начать</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">songkim’s 엄마식당 · Бесплатно · Открытый код</p>
+      <h1><span class="line">Сделано для мамы.</span><span class="line">Весь ресторан в одной программе.</span></h1>
+      <p class="hero-sub">Теперь с <strong>открытым кодом</strong>, для всех.</p>
+      <figure class="intro">
+        <video src="../intro.mp4" poster="../intro-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Видео на 44 секунды: обещание 40 000 вон в месяц, штраф в миллионы вон за расторжение и бесплатная система, сделанная для мамы"></video>
+        <img class="intro-still" src="../intro-poster.jpg" alt="" width="1280" height="720">
+      </figure>
+      <p class="video-note">Видео на корейском. История продолжается ниже.</p>
+      <p class="scroll-hint" aria-hidden="true">Прокрутите, чтобы прочитать историю<span class="chev"></span></p>
+    </div>
+  </section>
+
+  <!-- 2. 이야기 (스크롤하면 장면이 넘어감) -->
+  <section class="story" aria-label="Почему мы это сделали">
+    <div class="stage" aria-hidden="true">
+      <div class="dim"></div>
+      <svg class="tear" viewBox="0 0 40 60"><path d="M20 2C20 2 4 26 4 38a16 16 0 0 0 32 0C36 26 20 2 20 2z"/></svg>
+      <div class="ripple"></div>
+    </div>
+
+    <div class="beats">
+      <article class="beat">
+        <p class="kicker">Корея, день открытия</p>
+        <p class="say">«Всего <mark>40 000 вон</mark> в месяц».</p>
+        <p class="small">Мы поверили и взяли в аренду систему заказов.</p>
+      </article>
+
+      <article class="beat">
+        <p class="kicker">Через несколько месяцев</p>
+        <p class="say">Дела пошли плохо.</p>
+        <p class="small">Чтобы убрать хотя бы один ежемесячный платёж, мы позвонили расторгнуть договор.</p>
+      </article>
+
+      <article class="beat beat-shock">
+        <p class="kicker">Ответ</p>
+        <p class="huge"><span class="strike">40 000 вон в месяц</span><br><span class="red">Миллионы вон</span></p>
+        <p class="small">Столько нужно было заплатить за расторжение.</p>
+      </article>
+
+      <article class="beat">
+        <p class="say">У малого бизнеса<br><strong>не было выбора.</strong></p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="kicker">Поэтому</p>
+        <p class="say">Мы сделали своё.<br>Для мамы.</p>
+        <p class="small">Заказы, склад, выручка и персонал. Доведено до ума каждодневной работой в нашем ресторане.</p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="say">А теперь<br><strong class="warm">это для всех.</strong></p>
+        <p class="small">Без абонплаты. Без штрафов. Без договора.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 올인원 -->
+  <section id="allinone" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Всё в одном</p>
+      <h2 class="reveal">От заказа до зарплаты —<br>одна программа.</h2>
+      <ul class="cards">
+        <li class="reveal">
+          <div class="mock m-order" aria-hidden="true" dir="ltr">
+            <div class="tab"><div class="tiles"><i></i><i class="hit"></i><i></i><i></i></div><b class="cta">Заказать</b></div>
+            <span class="tap"></span><span class="ok">✓ Заказано</span>
+          </div>
+          <span class="num">01</span><h3>Система заказов</h3><p>Гости заказывают с планшета на столе или по QR-коду со своего телефона. С фото и видео блюд.</p></li>
+        <li class="reveal">
+          <div class="mock m-kds" aria-hidden="true" dir="ltr">
+            <div class="tk new"><b>#3</b><span>Кимчи-тиге 2</span><em>Новый</em></div>
+            <div class="tk cook"><b>#7</b><span>Острая свинина 1</span><em>Готовится</em></div>
+            <div class="tk done"><b>#1</b><span>Твенджан-тиге 1</span><em>Готово</em></div>
+          </div>
+          <span class="num">02</span><h3>Экран кухни</h3><p>Заказы появляются сразу. Отмечайте каждое блюдо: готовится, готово, подано.</p></li>
+        <li class="reveal">
+          <div class="mock m-pay" aria-hidden="true" dir="ltr">
+            <div class="bill"><span class="half l">Карта 24 000</span><span class="half r">Наличные 24 000</span></div>
+            <div class="tables"><i></i><i class="free"></i><i></i><i></i><i></i><i class="busy"></i></div>
+          </div>
+          <span class="num">03</span><h3>Касса и оплата</h3><p>Раздельный счёт, освобождение столов и брони на одном экране кассы.</p></li>
+        <li class="reveal">
+          <div class="mock m-stock" aria-hidden="true" dir="ltr">
+            <div class="row"><span>Свинина</span><div class="gauge"><i></i></div><span class="cnt"><span class="roll"><b>12</b><b>11</b><b>10</b><b>9</b><b>12</b></span></span></div>
+            <div class="row"><span>Тофу</span><div class="gauge g2"><i></i></div><span class="cnt">8</span></div>
+            <p class="minus">−1 авто</p>
+          </div>
+          <span class="num">04</span><h3>Склад</h3><p>Списание по рецепту при каждой продаже и автоматический возврат при отмене.</p></li>
+        <li class="reveal">
+          <div class="mock m-staff" aria-hidden="true" dir="ltr">
+            <div class="who"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+            <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="num">05</span><h3>Персонал</h3><p>Права, учёт смен и зарплата. Каждый видит только нужные ему разделы.</p></li>
+        <li class="reveal">
+          <div class="mock m-sales" aria-hidden="true" dir="ltr">
+            <div class="bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:68%"></i><i style="--h:60%"></i><i style="--h:84%"></i><i style="--h:96%"></i></div>
+            <span class="up">▲ 12%</span>
+          </div>
+          <span class="num">06</span><h3>Выручка и расходы</h3><p>Выручка и прибыль за день, неделю, месяц и год, хиты продаж и выручка по часам — с одного взгляда.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3-1. 실제 화면 (CSS 탭, JS 없음) -->
+  <section id="screens" class="sec dark showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">Настоящие экраны</p>
+      <h2 class="reveal">Экраны, с которыми вы работаете каждый день,<br>как они есть.</h2>
+      <div class="shots reveal">
+        <input type="radio" name="shot" id="s1" class="sr"><input type="radio" name="shot" id="s2" class="sr" checked><input type="radio" name="shot" id="s3" class="sr"><input type="radio" name="shot" id="s4" class="sr"><input type="radio" name="shot" id="s5" class="sr"><input type="radio" name="shot" id="s6" class="sr">
+        <div class="shot-tabs" role="presentation"><label for="s1">Заказ гостя</label><label for="s2">Кухня</label><label for="s3">Касса</label><label for="s4">Склад</label><label for="s5">График</label><label for="s6">Выручка</label></div>
+        <div class="frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <figure class="pane p1"><img src="../shots/01-order.webp" alt="Заказ гостя (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>Гости заказывают прямо с планшета на столе.</figcaption></figure>
+          <figure class="pane p2"><img src="../shots/02-kitchen.webp" alt="Кухня (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>Новый → готовится → к подаче. Одно касание — и дальше.</figcaption></figure>
+          <figure class="pane p3"><img src="../shots/03-counter.webp" alt="Касса (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>План зала как есть. У каждого стола видны сумма и время.</figcaption></figure>
+          <figure class="pane p4"><img src="../shots/04-stock.webp" alt="Склад (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>Списание при каждой продаже и подсказка, что пора дозаказать.</figcaption></figure>
+          <figure class="pane p5"><img src="../shots/05-staff.webp" alt="График (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>Недельный график и затраты на персонал на одном экране.</figcaption></figure>
+          <figure class="pane p6"><img src="../shots/06-sales.webp" alt="Выручка (демо-данные)" width="1440" height="900" loading="lazy"><figcaption>Динамика выручки, расходов и прибыли и цифры за сегодня.</figcaption></figure>
+        </div>
+      </div>
+      <p class="note center reveal">Снимки экрана сделаны на демо-данных.</p>
+    </div>
+  </section>
+
+  <!-- 4. 간단한 구성 -->
+  <section id="easy" class="sec cream">
+    <div class="wrap">
+      <p class="eyebrow reveal">Начать просто</p>
+      <h2 class="reveal">Купите планшет,<br>подключите к ПК — <span class="warm">готово.</span></h2>
+      <div class="flow reveal" aria-label="Планшет и ПК в одной сети Wi-Fi">
+        <div class="node">
+          <svg viewBox="0 0 64 80" aria-hidden="true"><rect x="4" y="4" width="56" height="72" rx="8"/><rect x="12" y="14" width="40" height="48" rx="2" class="fill"/><circle cx="32" cy="69" r="2.5"/></svg>
+          <b>Планшет на столе</b><span>Гость заказывает</span>
+        </div>
+        <div class="wire"><span>Wi-Fi заведения</span></div>
+        <div class="node">
+          <svg viewBox="0 0 80 72" aria-hidden="true"><rect x="4" y="4" width="72" height="46" rx="4"/><rect x="11" y="11" width="58" height="32" rx="1" class="fill"/><path d="M30 50l-4 14h28l-4-14M20 66h40"/></svg>
+          <b>Один ПК в заведении</b><span>Касса · Кухня · Управление</span>
+        </div>
+      </div>
+      <p class="center small reveal">Без дорогих фирменных терминалов, без монтажа, без визитов продавцов.</p>
+    </div>
+  </section>
+
+  <!-- 5. 비용 -->
+  <section id="price" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Сколько стоит?</p>
+      <p class="zero reveal" dir="ltr">0<span> ₽</span></p>
+      <h2 class="reveal center">Бесплатно. Правда.</h2>
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th></th><th>Обычная арендная система заказов</th><th class="us">엄마식당</th></tr></thead>
+          <tbody>
+            <tr><th>Абонплата</th><td>Каждый месяц</td><td class="us">0 ₽</td></tr>
+            <tr><th>Договор и штраф</th><td>По договору</td><td class="us">Нет</td></tr>
+            <tr><th>Устройства</th><td>Терминалы поставщика</td><td class="us">Любой планшет</td></tr>
+            <tr><th>Ваши данные о продажах</th><td>На их серверах</td><td class="us">На вашем ПК</td></tr>
+            <tr><th>Если хотите прекратить</th><td>Процедура расторжения</td><td class="us">Просто выключите</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two" id="start">
+        <div class="plan reveal">
+          <p class="tag">Установите сами</p>
+          <p class="price">Бесплатно</p>
+          <p>Ставится на ПК в вашем заведении. Все шаги открыты.</p>
+          <ol class="steps">
+            <li>Установите Docker на ПК</li>
+            <li>Создайте файл настроек (ключи создаются сами)</li>
+            <li><code>docker compose up -d --build</code></li>
+            <li>Откройте адрес стола на каждом планшете</li>
+          </ol>
+          <p><a class="more" href="#install">Полная инструкция по установке →</a></p>
+        </div>
+        <div class="plan plan-pick reveal">
+          <p class="tag">Разместим за вас</p>
+          <p class="price">Только хостинг</p>
+          <p>Если установить сложно, мы всё настроим. Вы платите только за сервер, а не за программу.</p>
+          <ul class="ticks">
+            <li>Без договора, отказ в любой момент</li>
+            <li>Все данные можно забрать в любой момент</li>
+            <li>Позже можно перейти на свою установку</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-1. 설치 방법 -->
+  <section id="install" class="sec cream">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Установка через Docker Compose</p>
+      <h2 class="reveal">Несколько команд —<br>и всё работает на вашем ПК.</h2>
+
+      <p class="install-lead reveal">Выполняйте команды в терминале Linux (или WSL в Windows). Нужны Docker, Docker Compose (v2) и <code>openssl</code>.</p>
+      <ol class="install">
+        <li class="reveal">
+          <h3>Установите Docker</h3>
+          <p>Установите Docker Desktop (Windows, Mac) или Docker Engine (Linux) на ПК заведения.</p>
+        </li>
+        <li class="reveal">
+          <h3>Создайте файл настроек</h3>
+          <p>Пароль базы данных и секретный ключ создаются автоматически.</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env</code></pre>
+          <p>Сохраните копию <code>.env</code>. Без неё не получится снова подключиться к базе данных.</p>
+        </li>
+        <li class="reveal">
+          <h3>Соберите и запустите</h3>
+<pre dir="ltr"><code>docker compose up -d --build
+docker compose ps</code></pre>
+          <p>Если в <code>docker compose ps</code> везде Up — всё готово. Первый запуск занимает несколько минут. Остановить: <code>docker compose down</code>, запустить снова: <code>docker compose up -d</code> (данные сохраняются).</p>
+        </li>
+        <li class="reveal">
+          <h3>Создайте первого администратора</h3>
+          <p>Зарегистрируйтесь на <code>http://пк-заведения:5173</code> (например, с ID <code>songkim</code>), затем на сервере выполните:</p>
+<pre dir="ltr"><code>docker compose exec core-api /app/restaurant-core-api make-super-admin songkim</code></pre>
+          <p>Когда появится подтверждение, обновите страницу. Вверху появится меню <b>общего управления</b>. Владельцев и сотрудников потом добавляют через интерфейс.</p>
+        </li>
+        <li class="reveal">
+          <h3>Откройте экраны</h3>
+          <div class="ports">
+            <p><b>Управление и касса</b><code dir="ltr">http://пк-заведения:5173</code></p>
+            <p><b>Заказ гостя (планшет, телефон)</b><code dir="ltr">http://пк-заведения:5174</code></p>
+            <p><b>Кухня</b><code dir="ltr">http://пк-заведения:5175</code></p>
+            <p><b>Эта страница</b><code dir="ltr">http://пк-заведения:5176</code></p>
+          </div>
+          <p>Планшетам достаточно быть в одной сети Wi-Fi с ПК. Резервная копия делается при запуске, а затем каждый день в 4:00.</p>
+        </li>
+      </ol>
+
+      <div class="offline reveal">
+        <h3>Работает и без интернета</h3>
+        <p><b>На ПК с интернетом</b> упакуйте образы (около 220 МБ).</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env
+docker compose build
+docker compose pull db backup
+docker save $(docker compose config --images | sort -u) | gzip &gt; restaurant-images.tar.gz</code></pre>
+        <p>Перенесите <code>restaurant-images.tar.gz</code> и папку <code>restaurant-docker-compose</code> на флешку. Затем <b>на ПК заведения</b> (Docker уже установлен):</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+docker load -i restaurant-images.tar.gz
+docker compose up -d --no-build --pull never
+docker compose ps</code></pre>
+        <p>Потом выполните шаг 4 (создать первого администратора).</p>
+        <div class="can">
+          <p><b>Работает офлайн</b>Заказы, экран кухни в реальном времени, оплаты, склад, выручка, персонал и смены, учётные записи и права, резервные копии</p>
+          <p><b>Нужен интернет</b>Вход через Google и Naver, видео YouTube в меню, ярлыки ИИ-аналитики, внешние ссылки этой страницы</p>
+        </div>
+      </div>
+      <p class="note reveal">Этот способ установки прошёл 46 интеграционных тестов как с интернетом, так и полностью офлайн. Подробная инструкция — <code>restaurant-docker-compose/INSTALL.md</code> в исходниках (на корейском).</p>
+    </div>
+  </section>
+
+  <!-- 6. 기기 추천 -->
+  <section id="devices" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Устройства</p>
+      <h2 class="reveal">Подойдёт любой из этих планшетов.</h2>
+      <ul class="products">
+        <li class="reveal"><p class="tier">Бюджетный</p><h3>Android-планшет 9–10"</h3><p>Для небольших столов. Модель с Wi-Fi, 64 ГБ хватит.</p></li>
+        <li class="reveal best"><p class="tier">Рекомендуем</p><h3>Android-планшет 11"</h3><p>Фото блюд хорошо видно. Берите бренд с местным сервисом.</p></li>
+        <li class="reveal"><p class="tier">Надолго</p><h3>Планшет 11", от 8 000 мА·ч</h3><p>Больше батарея и дольше обновления.</p></li>
+        <li class="reveal"><p class="tier">Apple</p><h3>iPad (11")</h3><p>Если в заведении уже есть iPad.</p></li>
+      </ul>
+      <h3 class="sub reveal">Как продержаться весь день</h3>
+      <p class="reveal">С постоянно включённым экраном планшет сам по себе не продержится 12 часов. Надёжнее всего <strong>провести кабель зарядки под столом</strong>. Включите защиту батареи (заряд до 80–85%), и планшет можно держать на зарядке постоянно. Если кабель не провести, подключите повербанк на 20 000 мА·ч со сквозной зарядкой.</p>
+      <p class="note reveal">Покупайте официальные сертифицированные устройства. Держите один-два запасных планшета, чтобы сразу заменить сломавшийся.</p>
+    </div>
+  </section>
+
+  <!-- 7. 목표 -->
+  <section class="sec dark goal">
+    <div class="wrap goal-grid">
+      <img class="goal-img reveal" src="../poster-songkims.jpg" alt="Картина: мама в фартуке, скрестив руки, с улыбкой смотрит в небо; позади вывеска 엄마식당 и города мира." width="720" height="720" loading="lazy">
+      <div class="goal-text">
+        <p class="eyebrow reveal">Наша цель</p>
+        <p class="goal-line reveal">Чтобы однажды такие системы предоставляло само государство,</p>
+        <p class="goal-big reveal">и малому бизнесу<br>больше не приходилось плакать.</p>
+        <p class="reveal"><a class="btn" href="#start">Начать бесплатно</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="132" height="48"></p>
+    <p>songkim’s 엄마식당 · Управление рестораном с открытым кодом</p>
+    <p>Названия продуктов — товарные знаки их владельцев; эта страница с ними не связана. 엄마식당 по-корейски значит «мамин ресторан». История выше случилась с теми, кто это сделал.</p>
+  </div>
+</footer>
+</body>
+</html>

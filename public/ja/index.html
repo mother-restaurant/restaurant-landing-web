@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="ja" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>songkim’s 엄마식당 · 母のためにつくった飲食店管理オールインワン</title>
+<meta name="description" content="注文、厨房、スタッフ、在庫、売上までオールインワン。月額料金も解約金もない、無料のオープンソース飲食店管理ソフト。">
+<meta name="theme-color" content="#fff8ee">
+<meta name="author" content="songkim">
+<!-- 이 파일은 i18n/build.py 가 만든다. 직접 고치지 말고 i18n/template.html 과 i18n/<언어>.json 을 고친 뒤 다시 만든다. -->
+<!-- 공유 미리보기. 도메인이 정해지면 og:image 를 https://도메인/... 전체 주소로 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="songkim’s 엄마식당">
+<meta property="og:title" content="songkim’s 엄마식당 · 無料オープンソースの飲食店管理">
+<meta property="og:description" content="母のためにつくった飲食店管理オールインワン。いま、みんなのためにオープンソースで公開します。">
+<meta property="og:image" content="../og-songkims.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="zh" href="../zh/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="bn" href="../bn/">
+<link rel="alternate" hreflang="ur" href="../ur/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" href="../mark-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../mark-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="110" height="40"></a>
+    <nav aria-label="メニュー">
+      <a href="#allinone">機能</a>
+      <a href="#price">料金</a>
+      <a href="#devices">端末</a>
+      <details class="lang"><summary aria-label="言語を切り替える"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>日本語</span></summary><ul><li><a href="../" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../zh/" hreflang="zh" lang="zh">中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../bn/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="../ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja" aria-current="page">日本語</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
+      <a class="nav-cta" href="#start">はじめる</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">songkim’s 엄마식당 · 無料 · オープンソース</p>
+      <h1><span class="line">母のためにつくった</span><span class="line">飲食店管理オールインワン</span></h1>
+      <p class="hero-sub">いま、みんなのために<strong>オープンソースで公開</strong>します。</p>
+      <figure class="intro">
+        <video src="../intro.mp4" poster="../intro-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="44秒の紹介動画：月4万ウォンという約束、数百万ウォンの解約金、そして母のためにつくった無料の飲食店システム"></video>
+        <img class="intro-still" src="../intro-poster.jpg" alt="" width="1280" height="720">
+      </figure>
+      <p class="video-note">動画は韓国語です。ストーリーは下に続きます。</p>
+      <p class="scroll-hint" aria-hidden="true">スクロールしてストーリーを見る<span class="chev"></span></p>
+    </div>
+  </section>
+
+  <!-- 2. 이야기 (스크롤하면 장면이 넘어감) -->
+  <section class="story" aria-label="なぜつくったのか">
+    <div class="stage" aria-hidden="true">
+      <div class="dim"></div>
+      <svg class="tear" viewBox="0 0 40 60"><path d="M20 2C20 2 4 26 4 38a16 16 0 0 0 32 0C36 26 20 2 20 2z"/></svg>
+      <div class="ripple"></div>
+    </div>
+
+    <div class="beats">
+      <article class="beat">
+        <p class="kicker">韓国、お店を開いた日</p>
+        <p class="say">「月 <mark>4万ウォン</mark> で大丈夫です。」</p>
+        <p class="small">その言葉を信じて、注文システムを導入しました。</p>
+      </article>
+
+      <article class="beat">
+        <p class="kicker">数か月後</p>
+        <p class="say">お店の経営が苦しくなりました。</p>
+        <p class="small">毎月の出費を少しでも減らそうと、解約の電話をかけました。</p>
+      </article>
+
+      <article class="beat beat-shock">
+        <p class="kicker">返ってきた答え</p>
+        <p class="huge"><span class="strike">月4万ウォン</span><br><span class="red">数百万ウォン</span></p>
+        <p class="small">解約するにはそれだけ払えと言われました。</p>
+      </article>
+
+      <article class="beat">
+        <p class="say">小さなお店には<br><strong>選択肢がありませんでした。</strong></p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="kicker">だから</p>
+        <p class="say">自分でつくりました。<br>母のために。</p>
+        <p class="small">注文から在庫、売上、スタッフ管理まで。自分たちのお店で毎日使いながら磨いてきました。</p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="say">そしていま、<br><strong class="warm">みんなに公開します。</strong></p>
+        <p class="small">月額0円。解約金0円。契約なし。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 올인원 -->
+  <section id="allinone" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">オールインワン</p>
+      <h2 class="reveal">注文から給与まで、<br>ひとつのソフトで。</h2>
+      <ul class="cards">
+        <li class="reveal">
+          <div class="mock m-order" aria-hidden="true" dir="ltr">
+            <div class="tab"><div class="tiles"><i></i><i class="hit"></i><i></i><i></i></div><b class="cta">注文する</b></div>
+            <span class="tap"></span><span class="ok">✓ 注文完了</span>
+          </div>
+          <span class="num">01</span><h3>注文システム</h3><p>テーブルのタブレットか、お客様のスマホでQRを読んで注文。メニューの写真や動画も表示します。</p></li>
+        <li class="reveal">
+          <div class="mock m-kds" aria-hidden="true" dir="ltr">
+            <div class="tk new"><b>#3</b><span>キムチチゲ 2</span><em>新規</em></div>
+            <div class="tk cook"><b>#7</b><span>豚肉炒め 1</span><em>調理中</em></div>
+            <div class="tk done"><b>#1</b><span>テンジャンチゲ 1</span><em>完了</em></div>
+          </div>
+          <span class="num">02</span><h3>厨房画面</h3><p>注文がすぐに表示されます。調理開始、完了、配膳まで品目ごとにチェック。</p></li>
+        <li class="reveal">
+          <div class="mock m-pay" aria-hidden="true" dir="ltr">
+            <div class="bill"><span class="half l">カード 24,000</span><span class="half r">現金 24,000</span></div>
+            <div class="tables"><i></i><i class="free"></i><i></i><i></i><i></i><i class="busy"></i></div>
+          </div>
+          <span class="num">03</span><h3>レジ・会計</h3><p>割り勘、テーブルの片付け、予約まで、レジのひとつの画面で。</p></li>
+        <li class="reveal">
+          <div class="mock m-stock" aria-hidden="true" dir="ltr">
+            <div class="row"><span>豚肉</span><div class="gauge"><i></i></div><span class="cnt"><span class="roll"><b>12</b><b>11</b><b>10</b><b>9</b><b>12</b></span></span></div>
+            <div class="row"><span>豆腐</span><div class="gauge g2"><i></i></div><span class="cnt">8</span></div>
+            <p class="minus">−1 自動で差し引き</p>
+          </div>
+          <span class="num">04</span><h3>在庫</h3><p>売れるたびにレシピどおり自動で差し引き。取り消すと自動で戻します。</p></li>
+        <li class="reveal">
+          <div class="mock m-staff" aria-hidden="true" dir="ltr">
+            <div class="who"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+            <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="num">05</span><h3>スタッフ</h3><p>権限、勤務記録、給与まで。スタッフごとに必要なメニューだけ表示。</p></li>
+        <li class="reveal">
+          <div class="mock m-sales" aria-hidden="true" dir="ltr">
+            <div class="bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:68%"></i><i style="--h:60%"></i><i style="--h:84%"></i><i style="--h:96%"></i></div>
+            <span class="up">▲ 12%</span>
+          </div>
+          <span class="num">06</span><h3>売上・支出</h3><p>日・週・月・年の売上と利益、人気メニュー、時間帯別の売上がひと目で。</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3-1. 실제 화면 (CSS 탭, JS 없음) -->
+  <section id="screens" class="sec dark showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">実際の画面</p>
+      <h2 class="reveal">毎日使う画面を、<br>そのままお見せします。</h2>
+      <div class="shots reveal">
+        <input type="radio" name="shot" id="s1" class="sr"><input type="radio" name="shot" id="s2" class="sr" checked><input type="radio" name="shot" id="s3" class="sr"><input type="radio" name="shot" id="s4" class="sr"><input type="radio" name="shot" id="s5" class="sr"><input type="radio" name="shot" id="s6" class="sr">
+        <div class="shot-tabs" role="presentation"><label for="s1">お客様の注文</label><label for="s2">厨房</label><label for="s3">レジ</label><label for="s4">在庫</label><label for="s5">シフト表</label><label for="s6">売上</label></div>
+        <div class="frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <figure class="pane p1"><img src="../shots/01-order.webp" alt="お客様の注文 (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>テーブルのタブレットでお客様が直接注文します。</figcaption></figure>
+          <figure class="pane p2"><img src="../shots/02-kitchen.webp" alt="厨房 (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>新規 → 調理中 → 配膳待ち。ボタンひとつで進めます。</figcaption></figure>
+          <figure class="pane p3"><img src="../shots/03-counter.webp" alt="レジ (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>お店のレイアウトそのまま。テーブルごとに金額と時間が見えます。</figcaption></figure>
+          <figure class="pane p4"><img src="../shots/04-stock.webp" alt="在庫 (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>売れるたびに自動で差し引き、発注が必要な食材を知らせます。</figcaption></figure>
+          <figure class="pane p5"><img src="../shots/05-staff.webp" alt="シフト表 (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>週間シフトと人件費をひとつの画面で。</figcaption></figure>
+          <figure class="pane p6"><img src="../shots/06-sales.webp" alt="売上 (デモデータ)" width="1440" height="900" loading="lazy"><figcaption>売上・支出・利益の推移と今日の実績。</figcaption></figure>
+        </div>
+      </div>
+      <p class="note center reveal">デモデータで撮影した画面です。</p>
+    </div>
+  </section>
+
+  <!-- 4. 간단한 구성 -->
+  <section id="easy" class="sec cream">
+    <div class="wrap">
+      <p class="eyebrow reveal">はじめるのは簡単</p>
+      <h2 class="reveal">タブレットを買って、<br>PCにつなげば<span class="warm">完了。</span></h2>
+      <div class="flow reveal" aria-label="タブレットとPCを同じWi-Fiに接続">
+        <div class="node">
+          <svg viewBox="0 0 64 80" aria-hidden="true"><rect x="4" y="4" width="56" height="72" rx="8"/><rect x="12" y="14" width="40" height="48" rx="2" class="fill"/><circle cx="32" cy="69" r="2.5"/></svg>
+          <b>テーブルのタブレット</b><span>お客様が注文</span>
+        </div>
+        <div class="wire"><span>お店のWi-Fi</span></div>
+        <div class="node">
+          <svg viewBox="0 0 80 72" aria-hidden="true"><rect x="4" y="4" width="72" height="46" rx="4"/><rect x="11" y="11" width="58" height="32" rx="1" class="fill"/><path d="M30 50l-4 14h28l-4-14M20 66h40"/></svg>
+          <b>お店のPC 1台</b><span>レジ · 厨房 · 管理</span>
+        </div>
+      </div>
+      <p class="center small reveal">高価な専用端末も、工事も、営業の予約もいりません。</p>
+    </div>
+  </section>
+
+  <!-- 5. 비용 -->
+  <section id="price" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">料金は？</p>
+      <p class="zero reveal" dir="ltr">0<span>円</span></p>
+      <h2 class="reveal center">無料です。本当に。</h2>
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th></th><th>よくあるレンタル注文システム</th><th class="us">엄마식당</th></tr></thead>
+          <tbody>
+            <tr><th>月額料金</th><td>毎月かかる</td><td class="us">0円</td></tr>
+            <tr><th>契約・解約金</th><td>契約による</td><td class="us">なし</td></tr>
+            <tr><th>端末</th><td>指定の端末</td><td class="us">どのタブレットでも</td></tr>
+            <tr><th>売上データ</th><td>業者のサーバー</td><td class="us">自分のPC</td></tr>
+            <tr><th>やめるとき</th><td>解約手続き</td><td class="us">電源を切るだけ</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two" id="start">
+        <div class="plan reveal">
+          <p class="tag">自分でインストール</p>
+          <p class="price">無料</p>
+          <p>お店のPCに自分でインストールして使います。手順はすべて公開しています。</p>
+          <ol class="steps">
+            <li>PCにDockerをインストール</li>
+            <li>設定ファイルをつくる（鍵は自動生成）</li>
+            <li><code>docker compose up -d --build</code></li>
+            <li>タブレットでテーブルのアドレスを開く</li>
+          </ol>
+          <p><a class="more" href="#install">インストール手順をくわしく見る →</a></p>
+        </div>
+        <div class="plan plan-pick reveal">
+          <p class="tag">代わりに設置します</p>
+          <p class="price">サーバー代だけ</p>
+          <p>インストールが難しければ代わりに設置します。サーバー代だけいただき、ソフト代はいただきません。</p>
+          <ul class="ticks">
+            <li>契約なし、いつでもやめられる</li>
+            <li>データはいつでも丸ごと持ち出せる</li>
+            <li>あとから自分でのインストールに移せる</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-1. 설치 방법 -->
+  <section id="install" class="sec cream">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Docker Composeでインストール</p>
+      <h2 class="reveal">数行のコマンドで、<br>お店のPCに入ります。</h2>
+
+      <p class="install-lead reveal">コマンドはLinux（またはWindowsのWSL）のターミナルで実行します。必要なもの：Docker、Docker Compose（v2）、<code>openssl</code>。</p>
+      <ol class="install">
+        <li class="reveal">
+          <h3>Dockerをインストール</h3>
+          <p>お店のPCにDocker Desktop（Windows・Mac）またはDocker Engine（Linux）をインストールします。</p>
+        </li>
+        <li class="reveal">
+          <h3>設定ファイルをつくる</h3>
+          <p>パスワードと秘密鍵は自動でつくられます。</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env</code></pre>
+          <p><code>.env</code> をなくすとDBに接続できなくなるので、別に保管してください。</p>
+        </li>
+        <li class="reveal">
+          <h3>ビルドして起動</h3>
+<pre dir="ltr"><code>docker compose up -d --build
+docker compose ps</code></pre>
+          <p><code>docker compose ps</code> ですべて Up なら成功です。初回は数分かかります。停止は <code>docker compose down</code>、再起動は <code>docker compose up -d</code>（データはそのまま）。</p>
+        </li>
+        <li class="reveal">
+          <h3>最初の管理者をつくる</h3>
+          <p><code>http://お店のPC:5173</code> で会員登録（例：ID <code>songkim</code>）してから、サーバーで：</p>
+<pre dir="ltr"><code>docker compose exec core-api /app/restaurant-core-api make-super-admin songkim</code></pre>
+          <p>確認メッセージが出たら画面を再読み込みしてください。上に<b>全体管理</b>メニューが出ます。オーナーやスタッフはそのあと画面から追加します。</p>
+        </li>
+        <li class="reveal">
+          <h3>アドレスを開く</h3>
+          <div class="ports">
+            <p><b>管理・レジ</b><code dir="ltr">http://お店のPC:5173</code></p>
+            <p><b>お客様の注文（タブレット・スマホ）</b><code dir="ltr">http://お店のPC:5174</code></p>
+            <p><b>厨房</b><code dir="ltr">http://お店のPC:5175</code></p>
+            <p><b>この紹介ページ</b><code dir="ltr">http://お店のPC:5176</code></p>
+          </div>
+          <p>タブレットとPCが同じWi-Fiにあれば大丈夫です。バックアップは起動時に1回、その後は毎日午前4時に自動で行われます。</p>
+        </li>
+      </ol>
+
+      <div class="offline reveal">
+        <h3>インターネットのないお店（閉域網）でも動きます</h3>
+        <p><b>インターネットにつながるPCで</b>イメージをまとめます（約220MB）。</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env
+docker compose build
+docker compose pull db backup
+docker save $(docker compose config --images | sort -u) | gzip &gt; restaurant-images.tar.gz</code></pre>
+        <p><code>restaurant-images.tar.gz</code> と <code>restaurant-docker-compose</code> フォルダをUSBで移したら、<b>お店のPCで</b>（Dockerは事前にインストール）：</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+docker load -i restaurant-images.tar.gz
+docker compose up -d --no-build --pull never
+docker compose ps</code></pre>
+        <p>そのあと上の手順4（最初の管理者をつくる）を行います。</p>
+        <div class="can">
+          <p><b>オフラインでできること</b>注文、厨房のリアルタイム画面、会計記録、在庫、売上、スタッフ・勤務、アカウント・権限、バックアップ</p>
+          <p><b>インターネットが必要なもの</b>Google・Naverログイン、YouTubeのメニュー動画、AI分析へのショートカット、このページの外部リンク</p>
+        </div>
+      </div>
+      <p class="note reveal">このインストール方法は、オンラインと完全オフラインの両方で46件の統合テストに合格しています。詳しい手順はソースの <code>restaurant-docker-compose/INSTALL.md</code>（韓国語）にあります。</p>
+    </div>
+  </section>
+
+  <!-- 6. 기기 추천 -->
+  <section id="devices" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">端末</p>
+      <h2 class="reveal">タブレットはこれで十分です。</h2>
+      <ul class="products">
+        <li class="reveal"><p class="tier">エントリー</p><h3>9〜10インチのAndroidタブレット</h3><p>小さなテーブルに。Wi-Fiモデル、64GBで十分です。</p></li>
+        <li class="reveal best"><p class="tier">おすすめ</p><h3>11インチのAndroidタブレット</h3><p>メニューの写真が見やすいサイズ。国内で修理しやすいメーカーを。</p></li>
+        <li class="reveal"><p class="tier">長く使う</p><h3>11インチ・8,000mAh以上</h3><p>バッテリーが大きく、アップデート期間も長め。</p></li>
+        <li class="reveal"><p class="tier">Apple</p><h3>iPad（11インチ）</h3><p>すでにiPadを使っているお店なら。</p></li>
+      </ul>
+      <h3 class="sub reveal">1日の営業をもたせるには</h3>
+      <p class="reveal">画面をつけっぱなしにすると、タブレット単体で12時間の営業はもちません。<strong>テーブルの下から充電ケーブルをつなぐ</strong>のが一番確実です。タブレットのバッテリー保護（80〜85%まで充電）をオンにすれば、つないだままでも大丈夫です。配線できない場合は、パススルー充電対応の20,000mAhモバイルバッテリーを付けてください。</p>
+      <p class="note reveal">正規品で安全認証のある端末を選んでください。テーブル数より1〜2台多く用意すれば、故障してもすぐ交換できます。</p>
+    </div>
+  </section>
+
+  <!-- 7. 목표 -->
+  <section class="sec dark goal">
+    <div class="wrap goal-grid">
+      <img class="goal-img reveal" src="../poster-songkims.jpg" alt="エプロン姿の母が腕を組み、笑顔で空を見上げている絵。背景に엄마식당の看板と世界の街並み。" width="720" height="720" loading="lazy">
+      <div class="goal-text">
+        <p class="eyebrow reveal">わたしたちの目標</p>
+        <p class="goal-line reveal">いつか国がこうしたシステムを自ら運営して、</p>
+        <p class="goal-big reveal">小さなお店の人たちが<br>もう泣かなくてすむように。</p>
+        <p class="reveal"><a class="btn" href="#start">無料ではじめる</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="132" height="48"></p>
+    <p>songkim’s 엄마식당 · オープンソースの飲食店管理ソフト</p>
+    <p>製品名は各社の商標であり、このページは各社とは関係ありません。엄마식당は韓国語で「お母さんの食堂」という意味です。上のストーリーはつくった人が実際に経験したことです。</p>
+  </div>
+</footer>
+</body>
+</html>

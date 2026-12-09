@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+*.secret.env
+node_modules/
+target/
+dist/
+*.tsbuildinfo
+*.zip
+*.tgz
+_backup_*/

@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>songkim’s 엄마식당 · Restaurant management, built for Mom</title>
+<meta name="description" content="Ordering, kitchen, staff, inventory and sales in one place. Free, open-source restaurant software with no monthly fee and no cancellation fee.">
+<meta name="theme-color" content="#fff8ee">
+<meta name="author" content="songkim">
+<!-- 이 파일은 i18n/build.py 가 만든다. 직접 고치지 말고 i18n/template.html 과 i18n/<언어>.json 을 고친 뒤 다시 만든다. -->
+<!-- 공유 미리보기. 도메인이 정해지면 og:image 를 https://도메인/... 전체 주소로 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="songkim’s 엄마식당">
+<meta property="og:title" content="songkim’s 엄마식당 · Free open-source restaurant management">
+<meta property="og:description" content="An all-in-one restaurant system built for Mom. Now open source, for everyone.">
+<meta property="og:image" content="../og-songkims.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="zh" href="../zh/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="bn" href="../bn/">
+<link rel="alternate" hreflang="ur" href="../ur/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" href="../mark-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../mark-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="110" height="40"></a>
+    <nav aria-label="Sections">
+      <a href="#allinone">Features</a>
+      <a href="#price">Price</a>
+      <a href="#devices">Devices</a>
+      <details class="lang"><summary aria-label="Change language"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>English</span></summary><ul><li><a href="../" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="../zh/" hreflang="zh" lang="zh">中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../bn/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="../ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
+      <a class="nav-cta" href="#start">Get started</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">songkim’s 엄마식당 · Free · Open source</p>
+      <h1><span class="line">Built for Mom.</span><span class="line">Restaurant management, all in one.</span></h1>
+      <p class="hero-sub">Now <strong>open source</strong>, for everyone.</p>
+      <figure class="intro">
+        <video src="../intro.mp4" poster="../intro-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="44-second intro video: a promise of 40,000 won a month, a cancellation fee of millions of won, and the free restaurant system built for Mom"></video>
+        <img class="intro-still" src="../intro-poster.jpg" alt="" width="1280" height="720">
+      </figure>
+      <p class="video-note">The video is in Korean. The story continues below.</p>
+      <p class="scroll-hint" aria-hidden="true">Scroll for the story<span class="chev"></span></p>
+    </div>
+  </section>
+
+  <!-- 2. 이야기 (스크롤하면 장면이 넘어감) -->
+  <section class="story" aria-label="Why we built it">
+    <div class="stage" aria-hidden="true">
+      <div class="dim"></div>
+      <svg class="tear" viewBox="0 0 40 60"><path d="M20 2C20 2 4 26 4 38a16 16 0 0 0 32 0C36 26 20 2 20 2z"/></svg>
+      <div class="ripple"></div>
+    </div>
+
+    <div class="beats">
+      <article class="beat">
+        <p class="kicker">Korea, the day the restaurant opened</p>
+        <p class="say">“It’s only <mark>40,000 won</mark> a month.”</p>
+        <p class="small">We believed it, and rented an ordering system.</p>
+      </article>
+
+      <article class="beat">
+        <p class="kicker">A few months later</p>
+        <p class="say">Business got hard.</p>
+        <p class="small">To cut at least one monthly bill, we called to cancel.</p>
+      </article>
+
+      <article class="beat beat-shock">
+        <p class="kicker">The answer</p>
+        <p class="huge"><span class="strike">40,000 won a month</span><br><span class="red">Millions of won</span></p>
+        <p class="small">That’s what we would have to pay to cancel.</p>
+      </article>
+
+      <article class="beat">
+        <p class="say">Small business owners<br><strong>had no choice.</strong></p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="kicker">So</p>
+        <p class="say">We built our own.<br>For Mom.</p>
+        <p class="small">Ordering, inventory, sales and staff. Refined by using it every day in our own restaurant.</p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="say">And now,<br><strong class="warm">it’s open to everyone.</strong></p>
+        <p class="small">No monthly fee. No cancellation fee. No contract.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 올인원 -->
+  <section id="allinone" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">All in one</p>
+      <h2 class="reveal">From orders to payroll,<br>one program.</h2>
+      <ul class="cards">
+        <li class="reveal">
+          <div class="mock m-order" aria-hidden="true" dir="ltr">
+            <div class="tab"><div class="tiles"><i></i><i class="hit"></i><i></i><i></i></div><b class="cta">Order</b></div>
+            <span class="tap"></span><span class="ok">✓ Ordered</span>
+          </div>
+          <span class="num">01</span><h3>Ordering system</h3><p>Guests order on a table tablet or by scanning a QR code with their phone. Menu photos and videos included.</p></li>
+        <li class="reveal">
+          <div class="mock m-kds" aria-hidden="true" dir="ltr">
+            <div class="tk new"><b>#3</b><span>Kimchi stew 2</span><em>New</em></div>
+            <div class="tk cook"><b>#7</b><span>Spicy pork 1</span><em>Cooking</em></div>
+            <div class="tk done"><b>#1</b><span>Soybean stew 1</span><em>Done</em></div>
+          </div>
+          <span class="num">02</span><h3>Kitchen display</h3><p>Orders appear instantly. Track each item from cooking to done to served.</p></li>
+        <li class="reveal">
+          <div class="mock m-pay" aria-hidden="true" dir="ltr">
+            <div class="bill"><span class="half l">Card 24.00</span><span class="half r">Cash 24.00</span></div>
+            <div class="tables"><i></i><i class="free"></i><i></i><i></i><i></i><i class="busy"></i></div>
+          </div>
+          <span class="num">03</span><h3>Counter & payments</h3><p>Split bills, clear tables and take reservations from one counter screen.</p></li>
+        <li class="reveal">
+          <div class="mock m-stock" aria-hidden="true" dir="ltr">
+            <div class="row"><span>Pork</span><div class="gauge"><i></i></div><span class="cnt"><span class="roll"><b>12</b><b>11</b><b>10</b><b>9</b><b>12</b></span></span></div>
+            <div class="row"><span>Tofu</span><div class="gauge g2"><i></i></div><span class="cnt">8</span></div>
+            <p class="minus">−1 auto</p>
+          </div>
+          <span class="num">04</span><h3>Inventory</h3><p>Stock is deducted by recipe on every sale, and restored automatically when an order is cancelled.</p></li>
+        <li class="reveal">
+          <div class="mock m-staff" aria-hidden="true" dir="ltr">
+            <div class="who"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+            <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="num">05</span><h3>Staff</h3><p>Permissions, shift records and payroll. Each person sees only the menus they need.</p></li>
+        <li class="reveal">
+          <div class="mock m-sales" aria-hidden="true" dir="ltr">
+            <div class="bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:68%"></i><i style="--h:60%"></i><i style="--h:84%"></i><i style="--h:96%"></i></div>
+            <span class="up">▲ 12%</span>
+          </div>
+          <span class="num">06</span><h3>Sales & expenses</h3><p>Daily, weekly, monthly and yearly sales and profit, best sellers and sales by hour at a glance.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3-1. 실제 화면 (CSS 탭, JS 없음) -->
+  <section id="screens" class="sec dark showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">Real screens</p>
+      <h2 class="reveal">The screens you’ll use every day,<br>exactly as they are.</h2>
+      <div class="shots reveal">
+        <input type="radio" name="shot" id="s1" class="sr"><input type="radio" name="shot" id="s2" class="sr" checked><input type="radio" name="shot" id="s3" class="sr"><input type="radio" name="shot" id="s4" class="sr"><input type="radio" name="shot" id="s5" class="sr"><input type="radio" name="shot" id="s6" class="sr">
+        <div class="shot-tabs" role="presentation"><label for="s1">Guest order</label><label for="s2">Kitchen</label><label for="s3">Counter</label><label for="s4">Inventory</label><label for="s5">Schedule</label><label for="s6">Sales</label></div>
+        <div class="frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <figure class="pane p1"><img src="../shots/01-order.webp" alt="Guest order (demo data)" width="1440" height="900" loading="lazy"><figcaption>Guests order directly on the table tablet.</figcaption></figure>
+          <figure class="pane p2"><img src="../shots/02-kitchen.webp" alt="Kitchen (demo data)" width="1440" height="900" loading="lazy"><figcaption>New → cooking → ready to serve. One tap moves an order along.</figcaption></figure>
+          <figure class="pane p3"><img src="../shots/03-counter.webp" alt="Counter (demo data)" width="1440" height="900" loading="lazy"><figcaption>Your floor plan, as it is. Each table shows its amount and time.</figcaption></figure>
+          <figure class="pane p4"><img src="../shots/04-stock.webp" alt="Inventory (demo data)" width="1440" height="900" loading="lazy"><figcaption>Deducted on every sale, with alerts for what needs reordering.</figcaption></figure>
+          <figure class="pane p5"><img src="../shots/05-staff.webp" alt="Schedule (demo data)" width="1440" height="900" loading="lazy"><figcaption>Weekly schedule and labor cost on one screen.</figcaption></figure>
+          <figure class="pane p6"><img src="../shots/06-sales.webp" alt="Sales (demo data)" width="1440" height="900" loading="lazy"><figcaption>Sales, expenses and profit trends, plus today’s numbers.</figcaption></figure>
+        </div>
+      </div>
+      <p class="note center reveal">Screenshots taken with demo data.</p>
+    </div>
+  </section>
+
+  <!-- 4. 간단한 구성 -->
+  <section id="easy" class="sec cream">
+    <div class="wrap">
+      <p class="eyebrow reveal">Simple to start</p>
+      <h2 class="reveal">Buy a tablet,<br>connect it to a PC, <span class="warm">done.</span></h2>
+      <div class="flow reveal" aria-label="Tablet and PC on the same Wi-Fi">
+        <div class="node">
+          <svg viewBox="0 0 64 80" aria-hidden="true"><rect x="4" y="4" width="56" height="72" rx="8"/><rect x="12" y="14" width="40" height="48" rx="2" class="fill"/><circle cx="32" cy="69" r="2.5"/></svg>
+          <b>Table tablet</b><span>Guests order</span>
+        </div>
+        <div class="wire"><span>Restaurant Wi-Fi</span></div>
+        <div class="node">
+          <svg viewBox="0 0 80 72" aria-hidden="true"><rect x="4" y="4" width="72" height="46" rx="4"/><rect x="11" y="11" width="58" height="32" rx="1" class="fill"/><path d="M30 50l-4 14h28l-4-14M20 66h40"/></svg>
+          <b>One PC in the restaurant</b><span>Counter · Kitchen · Admin</span>
+        </div>
+      </div>
+      <p class="center small reveal">No expensive proprietary terminals, no installation work, no sales calls.</p>
+    </div>
+  </section>
+
+  <!-- 5. 비용 -->
+  <section id="price" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">How much?</p>
+      <p class="zero reveal" dir="ltr"><span>$</span>0</p>
+      <h2 class="reveal center">It’s free. Really.</h2>
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th></th><th>Typical rented ordering system</th><th class="us">엄마식당</th></tr></thead>
+          <tbody>
+            <tr><th>Monthly fee</th><td>Every month</td><td class="us">$0</td></tr>
+            <tr><th>Contract & cancellation fee</th><td>Depends on contract</td><td class="us">None</td></tr>
+            <tr><th>Devices</th><td>Vendor’s terminals</td><td class="us">Any tablet</td></tr>
+            <tr><th>Your sales data</th><td>On their servers</td><td class="us">On your PC</td></tr>
+            <tr><th>When you stop</th><td>Cancellation process</td><td class="us">Just turn it off</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two" id="start">
+        <div class="plan reveal">
+          <p class="tag">Install it yourself</p>
+          <p class="price">Free</p>
+          <p>Install it on your own restaurant PC. Every step is public.</p>
+          <ol class="steps">
+            <li>Install Docker on the PC</li>
+            <li>Create the settings file (keys generated for you)</li>
+            <li><code>docker compose up -d --build</code></li>
+            <li>Open the table address on each tablet</li>
+          </ol>
+          <p><a class="more" href="#install">See the full install guide →</a></p>
+        </div>
+        <div class="plan plan-pick reveal">
+          <p class="tag">We host it for you</p>
+          <p class="price">Hosting cost only</p>
+          <p>If installing is hard, we’ll set it up for you. You pay only for the server, never for the software.</p>
+          <ul class="ticks">
+            <li>No contract, stop any time</li>
+            <li>Take all your data with you any time</li>
+            <li>Move to your own install later if you like</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-1. 설치 방법 -->
+  <section id="install" class="sec cream">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Install with Docker Compose</p>
+      <h2 class="reveal">A few commands,<br>and it runs on your PC.</h2>
+
+      <p class="install-lead reveal">Run the commands in a Linux (or Windows WSL) terminal. You need Docker, Docker Compose (v2) and <code>openssl</code>.</p>
+      <ol class="install">
+        <li class="reveal">
+          <h3>Install Docker</h3>
+          <p>Install Docker Desktop (Windows, Mac) or Docker Engine (Linux) on the restaurant PC.</p>
+        </li>
+        <li class="reveal">
+          <h3>Create the settings file</h3>
+          <p>The database password and secret key are generated automatically.</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env</code></pre>
+          <p>Keep a copy of <code>.env</code>. Without it you can’t reconnect to the database.</p>
+        </li>
+        <li class="reveal">
+          <h3>Build and start</h3>
+<pre dir="ltr"><code>docker compose up -d --build
+docker compose ps</code></pre>
+          <p>If everything shows Up in <code>docker compose ps</code>, you’re done. The first build takes a few minutes. Stop with <code>docker compose down</code>, start again with <code>docker compose up -d</code> (your data stays).</p>
+        </li>
+        <li class="reveal">
+          <h3>Create the first admin</h3>
+          <p>Sign up at <code>http://restaurant-pc:5173</code> (for example with the ID <code>songkim</code>), then on the server run:</p>
+<pre dir="ltr"><code>docker compose exec core-api /app/restaurant-core-api make-super-admin songkim</code></pre>
+          <p>When you see the confirmation, refresh the page. A <b>super admin</b> menu appears at the top. Owners and staff are added from the screens after that.</p>
+        </li>
+        <li class="reveal">
+          <h3>Open the screens</h3>
+          <div class="ports">
+            <p><b>Admin & counter</b><code dir="ltr">http://restaurant-pc:5173</code></p>
+            <p><b>Guest ordering (tablet, phone)</b><code dir="ltr">http://restaurant-pc:5174</code></p>
+            <p><b>Kitchen</b><code dir="ltr">http://restaurant-pc:5175</code></p>
+            <p><b>This intro page</b><code dir="ltr">http://restaurant-pc:5176</code></p>
+          </div>
+          <p>Tablets just need to be on the same Wi-Fi as the PC. A backup runs at start-up and then every day at 4 a.m.</p>
+        </li>
+      </ol>
+
+      <div class="offline reveal">
+        <h3>Works without internet, too</h3>
+        <p><b>On a PC with internet</b>, bundle the images (about 220 MB).</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env
+docker compose build
+docker compose pull db backup
+docker save $(docker compose config --images | sort -u) | gzip &gt; restaurant-images.tar.gz</code></pre>
+        <p>Copy <code>restaurant-images.tar.gz</code> and the <code>restaurant-docker-compose</code> folder to a USB drive. Then <b>on the restaurant PC</b> (with Docker already installed):</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+docker load -i restaurant-images.tar.gz
+docker compose up -d --no-build --pull never
+docker compose ps</code></pre>
+        <p>Then do step 4 above (create the first admin).</p>
+        <div class="can">
+          <p><b>Works offline</b>Ordering, live kitchen display, payment records, inventory, sales, staff and shifts, accounts and permissions, backups</p>
+          <p><b>Needs internet</b>Google and Naver login, YouTube menu videos, AI analysis shortcuts, external links on this page</p>
+        </div>
+      </div>
+      <p class="note reveal">This install method passed 46 integration tests both online and fully offline. The detailed guide is <code>restaurant-docker-compose/INSTALL.md</code> in the source (Korean).</p>
+    </div>
+  </section>
+
+  <!-- 6. 기기 추천 -->
+  <section id="devices" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Devices</p>
+      <h2 class="reveal">Any of these tablets will do.</h2>
+      <ul class="products">
+        <li class="reveal"><p class="tier">Budget</p><h3>9–10" Android tablet</h3><p>Fine for small tables. Wi-Fi model, 64 GB storage is enough.</p></li>
+        <li class="reveal best"><p class="tier">Recommended</p><h3>11" Android tablet</h3><p>Menu photos are easy to see. Pick a brand with local repair service.</p></li>
+        <li class="reveal"><p class="tier">Longer life</p><h3>11" tablet, 8,000 mAh+</h3><p>A bigger battery and longer software updates.</p></li>
+        <li class="reveal"><p class="tier">Apple</p><h3>iPad (11")</h3><p>If your restaurant already uses iPads.</p></li>
+      </ul>
+      <h3 class="sub reveal">Getting through a full day</h3>
+      <p class="reveal">With the screen always on, a tablet alone won’t last a 12-hour day. The surest fix is a <strong>charging cable run under the table</strong>. Turn on the tablet’s battery protection (charge to 80–85%) so it can stay plugged in. If you can’t run cables, attach a 20,000 mAh power bank that supports pass-through charging.</p>
+      <p class="note reveal">Buy officially sold, safety-certified devices. Keep one or two spares beyond your table count so a broken tablet can be swapped right away.</p>
+    </div>
+  </section>
+
+  <!-- 7. 목표 -->
+  <section class="sec dark goal">
+    <div class="wrap goal-grid">
+      <img class="goal-img reveal" src="../poster-songkims.jpg" alt="A painting of a mother in an apron, arms crossed, smiling up at the sky, with the 엄마식당 sign and cities of the world behind her." width="720" height="720" loading="lazy">
+      <div class="goal-text">
+        <p class="eyebrow reveal">Our goal</p>
+        <p class="goal-line reveal">One day, for governments to run systems like this themselves,</p>
+        <p class="goal-big reveal">so small business owners<br>never have to cry again.</p>
+        <p class="reveal"><a class="btn" href="#start">Start for free</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="132" height="48"></p>
+    <p>songkim’s 엄마식당 · Open-source restaurant management</p>
+    <p>Product names are trademarks of their owners; this page is not affiliated with them. 엄마식당 means “Mom’s Restaurant” in Korean. The story above happened to the people who built it.</p>
+  </div>
+</footer>
+</body>
+</html>

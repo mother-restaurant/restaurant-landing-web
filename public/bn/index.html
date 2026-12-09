@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="bn" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>songkim’s 엄마식당 · মায়ের জন্য তৈরি রেস্টুরেন্ট ব্যবস্থাপনা, সব এক জায়গায়</title>
+<meta name="description" content="অর্ডার, রান্নাঘর, কর্মী, স্টক আর বিক্রি এক জায়গায়। বিনামূল্যের ওপেন-সোর্স রেস্টুরেন্ট সফটওয়্যার, মাসিক ফি নেই, চুক্তি বাতিলের জরিমানাও নেই।">
+<meta name="theme-color" content="#fff8ee">
+<meta name="author" content="songkim">
+<!-- 이 파일은 i18n/build.py 가 만든다. 직접 고치지 말고 i18n/template.html 과 i18n/<언어>.json 을 고친 뒤 다시 만든다. -->
+<!-- 공유 미리보기. 도메인이 정해지면 og:image 를 https://도메인/... 전체 주소로 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="bn_BD">
+<meta property="og:site_name" content="songkim’s 엄마식당">
+<meta property="og:title" content="songkim’s 엄마식당 · বিনামূল্যের ওপেন-সোর্স রেস্টুরেন্ট ব্যবস্থাপনা">
+<meta property="og:description" content="মায়ের জন্য তৈরি অল-ইন-ওয়ান সিস্টেম। এখন সবার জন্য ওপেন সোর্স।">
+<meta property="og:image" content="../og-songkims.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="zh" href="../zh/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="bn" href="../bn/">
+<link rel="alternate" hreflang="ur" href="../ur/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" href="../mark-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../mark-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="110" height="40"></a>
+    <nav aria-label="বিভাগ">
+      <a href="#allinone">সুবিধা</a>
+      <a href="#price">খরচ</a>
+      <a href="#devices">ডিভাইস</a>
+      <details class="lang"><summary aria-label="ভাষা বদলান"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>বাংলা</span></summary><ul><li><a href="../" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../zh/" hreflang="zh" lang="zh">中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id">Bahasa Indonesia</a></li><li><a href="../bn/" hreflang="bn" lang="bn" aria-current="page">বাংলা</a></li><li><a href="../ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
+      <a class="nav-cta" href="#start">শুরু করুন</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">songkim’s 엄마식당 · বিনামূল্যে · ওপেন সোর্স</p>
+      <h1><span class="line">মায়ের জন্য তৈরি।</span><span class="line">রেস্টুরেন্ট ব্যবস্থাপনা, সব এক জায়গায়।</span></h1>
+      <p class="hero-sub">এখন <strong>ওপেন সোর্স</strong>, সবার জন্য।</p>
+      <figure class="intro">
+        <video src="../intro.mp4" poster="../intro-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="৪৪ সেকেন্ডের ভিডিও: মাসে ৪০,০০০ ওনের প্রতিশ্রুতি, চুক্তি বাতিলে লক্ষ লক্ষ ওন জরিমানা, আর মায়ের জন্য তৈরি বিনামূল্যের সিস্টেম"></video>
+        <img class="intro-still" src="../intro-poster.jpg" alt="" width="1280" height="720">
+      </figure>
+      <p class="video-note">ভিডিওটি কোরীয় ভাষায়। গল্পটি নিচে চলতে থাকে।</p>
+      <p class="scroll-hint" aria-hidden="true">গল্প দেখতে নিচে স্ক্রল করুন<span class="chev"></span></p>
+    </div>
+  </section>
+
+  <!-- 2. 이야기 (스크롤하면 장면이 넘어감) -->
+  <section class="story" aria-label="কেন আমরা এটা বানালাম">
+    <div class="stage" aria-hidden="true">
+      <div class="dim"></div>
+      <svg class="tear" viewBox="0 0 40 60"><path d="M20 2C20 2 4 26 4 38a16 16 0 0 0 32 0C36 26 20 2 20 2z"/></svg>
+      <div class="ripple"></div>
+    </div>
+
+    <div class="beats">
+      <article class="beat">
+        <p class="kicker">কোরিয়া, রেস্টুরেন্ট খোলার দিন</p>
+        <p class="say">“মাসে মাত্র <mark>৪০,০০০ ওন</mark>।”</p>
+        <p class="small">আমরা বিশ্বাস করে অর্ডার সিস্টেম ভাড়া নিলাম।</p>
+      </article>
+
+      <article class="beat">
+        <p class="kicker">কয়েক মাস পরে</p>
+        <p class="say">ব্যবসা কঠিন হয়ে গেল।</p>
+        <p class="small">অন্তত একটা মাসিক খরচ কমাতে আমরা চুক্তি বাতিলের জন্য ফোন করলাম।</p>
+      </article>
+
+      <article class="beat beat-shock">
+        <p class="kicker">উত্তর এল</p>
+        <p class="huge"><span class="strike">মাসে ৪০,০০০ ওন</span><br><span class="red">লক্ষ লক্ষ ওন</span></p>
+        <p class="small">বাতিল করতে হলে এতটাই দিতে হবে।</p>
+      </article>
+
+      <article class="beat">
+        <p class="say">ছোট ব্যবসায়ীদের<br><strong>কোনো উপায় ছিল না।</strong></p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="kicker">তাই</p>
+        <p class="say">আমরা নিজেরাই বানালাম।<br>মায়ের জন্য।</p>
+        <p class="small">অর্ডার, স্টক, বিক্রি আর কর্মী। নিজেদের রেস্টুরেন্টে প্রতিদিন ব্যবহার করে ঘষেমেজে তৈরি।</p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="say">আর এখন,<br><strong class="warm">এটা সবার জন্য।</strong></p>
+        <p class="small">মাসিক ফি নেই। জরিমানা নেই। চুক্তি নেই।</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 올인원 -->
+  <section id="allinone" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">সব এক জায়গায়</p>
+      <h2 class="reveal">অর্ডার থেকে বেতন পর্যন্ত,<br>একটাই প্রোগ্রাম।</h2>
+      <ul class="cards">
+        <li class="reveal">
+          <div class="mock m-order" aria-hidden="true" dir="ltr">
+            <div class="tab"><div class="tiles"><i></i><i class="hit"></i><i></i><i></i></div><b class="cta">অর্ডার</b></div>
+            <span class="tap"></span><span class="ok">✓ অর্ডার হয়েছে</span>
+          </div>
+          <span class="num">01</span><h3>অর্ডার সিস্টেম</h3><p>অতিথিরা টেবিলের ট্যাবলেট থেকে বা ফোনে QR স্ক্যান করে অর্ডার দেন। মেনুর ছবি ও ভিডিওসহ।</p></li>
+        <li class="reveal">
+          <div class="mock m-kds" aria-hidden="true" dir="ltr">
+            <div class="tk new"><b>#3</b><span>কিমচি স্টু 2</span><em>নতুন</em></div>
+            <div class="tk cook"><b>#7</b><span>ঝাল শূকর 1</span><em>রান্না হচ্ছে</em></div>
+            <div class="tk done"><b>#1</b><span>সয়াবিন স্টু 1</span><em>তৈরি</em></div>
+          </div>
+          <span class="num">02</span><h3>রান্নাঘরের স্ক্রিন</h3><p>অর্ডার সঙ্গে সঙ্গে দেখা যায়। প্রতিটি পদ চিহ্নিত করুন: রান্না হচ্ছে, তৈরি, পরিবেশিত।</p></li>
+        <li class="reveal">
+          <div class="mock m-pay" aria-hidden="true" dir="ltr">
+            <div class="bill"><span class="half l">কার্ড 24,000</span><span class="half r">নগদ 24,000</span></div>
+            <div class="tables"><i></i><i class="free"></i><i></i><i></i><i></i><i class="busy"></i></div>
+          </div>
+          <span class="num">03</span><h3>কাউন্টার ও পেমেন্ট</h3><p>বিল ভাগ করা, টেবিল খালি করা, রিজার্ভেশন, সব এক কাউন্টার স্ক্রিনে।</p></li>
+        <li class="reveal">
+          <div class="mock m-stock" aria-hidden="true" dir="ltr">
+            <div class="row"><span>শূকর</span><div class="gauge"><i></i></div><span class="cnt"><span class="roll"><b>12</b><b>11</b><b>10</b><b>9</b><b>12</b></span></span></div>
+            <div class="row"><span>টোফু</span><div class="gauge g2"><i></i></div><span class="cnt">8</span></div>
+            <p class="minus">−1 স্বয়ংক্রিয়</p>
+          </div>
+          <span class="num">04</span><h3>স্টক</h3><p>প্রতিটি বিক্রিতে রেসিপি অনুযায়ী আপনা থেকে কমে, অর্ডার বাতিল হলে আপনা থেকে ফেরত যায়।</p></li>
+        <li class="reveal">
+          <div class="mock m-staff" aria-hidden="true" dir="ltr">
+            <div class="who"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+            <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="num">05</span><h3>কর্মী</h3><p>অনুমতি, কাজের রেকর্ড আর বেতন। প্রত্যেকে শুধু দরকারি মেনু দেখেন।</p></li>
+        <li class="reveal">
+          <div class="mock m-sales" aria-hidden="true" dir="ltr">
+            <div class="bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:68%"></i><i style="--h:60%"></i><i style="--h:84%"></i><i style="--h:96%"></i></div>
+            <span class="up">▲ 12%</span>
+          </div>
+          <span class="num">06</span><h3>বিক্রি ও খরচ</h3><p>দৈনিক, সাপ্তাহিক, মাসিক ও বার্ষিক বিক্রি আর লাভ, সবচেয়ে বেশি বিক্রি হওয়া পদ আর ঘণ্টাভিত্তিক বিক্রি এক নজরে।</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3-1. 실제 화면 (CSS 탭, JS 없음) -->
+  <section id="screens" class="sec dark showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">আসল স্ক্রিন</p>
+      <h2 class="reveal">প্রতিদিন যে স্ক্রিন ব্যবহার করবেন,<br>ঠিক যেমন আছে।</h2>
+      <div class="shots reveal">
+        <input type="radio" name="shot" id="s1" class="sr"><input type="radio" name="shot" id="s2" class="sr" checked><input type="radio" name="shot" id="s3" class="sr"><input type="radio" name="shot" id="s4" class="sr"><input type="radio" name="shot" id="s5" class="sr"><input type="radio" name="shot" id="s6" class="sr">
+        <div class="shot-tabs" role="presentation"><label for="s1">অতিথির অর্ডার</label><label for="s2">রান্নাঘর</label><label for="s3">কাউন্টার</label><label for="s4">স্টক</label><label for="s5">শিফট</label><label for="s6">বিক্রি</label></div>
+        <div class="frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <figure class="pane p1"><img src="../shots/01-order.webp" alt="অতিথির অর্ডার (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>অতিথিরা সরাসরি টেবিলের ট্যাবলেটে অর্ডার দেন।</figcaption></figure>
+          <figure class="pane p2"><img src="../shots/02-kitchen.webp" alt="রান্নাঘর (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>নতুন → রান্না হচ্ছে → পরিবেশনের জন্য তৈরি। এক ট্যাপে এগিয়ে যায়।</figcaption></figure>
+          <figure class="pane p3"><img src="../shots/03-counter.webp" alt="কাউন্টার (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>আপনার রেস্টুরেন্টের নকশা যেমন আছে। প্রতিটি টেবিলে টাকা আর সময়।</figcaption></figure>
+          <figure class="pane p4"><img src="../shots/04-stock.webp" alt="স্টক (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>প্রতিটি বিক্রিতে কমে, আর জানায় কী আবার আনতে হবে।</figcaption></figure>
+          <figure class="pane p5"><img src="../shots/05-staff.webp" alt="শিফট (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>সাপ্তাহিক শিফট আর কর্মী খরচ এক স্ক্রিনে।</figcaption></figure>
+          <figure class="pane p6"><img src="../shots/06-sales.webp" alt="বিক্রি (ডেমো ডেটা)" width="1440" height="900" loading="lazy"><figcaption>বিক্রি, খরচ ও লাভের প্রবণতা, সঙ্গে আজকের হিসাব।</figcaption></figure>
+        </div>
+      </div>
+      <p class="note center reveal">স্ক্রিনশট ডেমো ডেটা দিয়ে নেওয়া।</p>
+    </div>
+  </section>
+
+  <!-- 4. 간단한 구성 -->
+  <section id="easy" class="sec cream">
+    <div class="wrap">
+      <p class="eyebrow reveal">শুরু করা সহজ</p>
+      <h2 class="reveal">একটা ট্যাবলেট কিনুন,<br>PC-তে যুক্ত করুন, <span class="warm">ব্যস।</span></h2>
+      <div class="flow reveal" aria-label="ট্যাবলেট আর PC একই Wi-Fi-তে">
+        <div class="node">
+          <svg viewBox="0 0 64 80" aria-hidden="true"><rect x="4" y="4" width="56" height="72" rx="8"/><rect x="12" y="14" width="40" height="48" rx="2" class="fill"/><circle cx="32" cy="69" r="2.5"/></svg>
+          <b>টেবিল ট্যাবলেট</b><span>অতিথি অর্ডার দেন</span>
+        </div>
+        <div class="wire"><span>রেস্টুরেন্টের Wi-Fi</span></div>
+        <div class="node">
+          <svg viewBox="0 0 80 72" aria-hidden="true"><rect x="4" y="4" width="72" height="46" rx="4"/><rect x="11" y="11" width="58" height="32" rx="1" class="fill"/><path d="M30 50l-4 14h28l-4-14M20 66h40"/></svg>
+          <b>রেস্টুরেন্টে একটা PC</b><span>কাউন্টার · রান্নাঘর · ব্যবস্থাপনা</span>
+        </div>
+      </div>
+      <p class="center small reveal">দামি বিশেষ টার্মিনাল নয়, ইনস্টলেশনের কাজ নয়, বিক্রয়কর্মীর সঙ্গে সাক্ষাৎও নয়।</p>
+    </div>
+  </section>
+
+  <!-- 5. 비용 -->
+  <section id="price" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">খরচ কত?</p>
+      <p class="zero reveal" dir="ltr"><span>৳</span>0</p>
+      <h2 class="reveal center">বিনামূল্যে। সত্যিই।</h2>
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th></th><th>সাধারণ ভাড়ার অর্ডার সিস্টেম</th><th class="us">엄마식당</th></tr></thead>
+          <tbody>
+            <tr><th>মাসিক ফি</th><td>প্রতি মাসে</td><td class="us">৳0</td></tr>
+            <tr><th>চুক্তি ও জরিমানা</th><td>চুক্তি অনুযায়ী</td><td class="us">নেই</td></tr>
+            <tr><th>ডিভাইস</th><td>নির্দিষ্ট টার্মিনাল</td><td class="us">যেকোনো ট্যাবলেট</td></tr>
+            <tr><th>আপনার বিক্রির ডেটা</th><td>তাদের সার্ভারে</td><td class="us">আপনার PC-তে</td></tr>
+            <tr><th>বন্ধ করতে চাইলে</th><td>বাতিলের প্রক্রিয়া</td><td class="us">শুধু বন্ধ করে দিন</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two" id="start">
+        <div class="plan reveal">
+          <p class="tag">নিজে ইনস্টল করুন</p>
+          <p class="price">বিনামূল্যে</p>
+          <p>রেস্টুরেন্টের PC-তে ইনস্টল করুন। সব ধাপ প্রকাশ্য।</p>
+          <ol class="steps">
+            <li>PC-তে Docker ইনস্টল করুন</li>
+            <li>সেটিং ফাইল তৈরি করুন (চাবি আপনা থেকে তৈরি হয়)</li>
+            <li><code>docker compose up -d --build</code></li>
+            <li>প্রতিটি ট্যাবলেটে টেবিলের ঠিকানা খুলুন</li>
+          </ol>
+          <p><a class="more" href="#install">পুরো ইনস্টল নির্দেশিকা দেখুন →</a></p>
+        </div>
+        <div class="plan plan-pick reveal">
+          <p class="tag">আমরা হোস্ট করে দেব</p>
+          <p class="price">শুধু হোস্টিং খরচ</p>
+          <p>ইনস্টল করা কঠিন হলে আমরা সেট করে দেব। আপনি শুধু সার্ভারের খরচ দেবেন, সফটওয়্যারের নয়।</p>
+          <ul class="ticks">
+            <li>চুক্তি নেই, যখন খুশি বন্ধ করুন</li>
+            <li>যেকোনো সময় সব ডেটা নিয়ে যান</li>
+            <li>পরে নিজের ইনস্টলে চলে যেতে পারেন</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-1. 설치 방법 -->
+  <section id="install" class="sec cream">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Docker Compose দিয়ে ইনস্টল</p>
+      <h2 class="reveal">কয়েকটা কমান্ড,<br>আর আপনার PC-তে চালু।</h2>
+
+      <p class="install-lead reveal">কমান্ডগুলো Linux (বা Windows WSL) টার্মিনালে চালান। লাগবে Docker, Docker Compose (v2) আর <code>openssl</code>।</p>
+      <ol class="install">
+        <li class="reveal">
+          <h3>Docker ইনস্টল করুন</h3>
+          <p>রেস্টুরেন্টের PC-তে Docker Desktop (Windows, Mac) বা Docker Engine (Linux) ইনস্টল করুন।</p>
+        </li>
+        <li class="reveal">
+          <h3>সেটিং ফাইল তৈরি করুন</h3>
+          <p>ডেটাবেসের পাসওয়ার্ড আর গোপন চাবি আপনা থেকে তৈরি হয়।</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env</code></pre>
+          <p><code>.env</code>-এর একটা কপি আলাদা রাখুন। এটা হারালে ডেটাবেসে আর যুক্ত হতে পারবেন না।</p>
+        </li>
+        <li class="reveal">
+          <h3>তৈরি করে চালু করুন</h3>
+<pre dir="ltr"><code>docker compose up -d --build
+docker compose ps</code></pre>
+          <p><code>docker compose ps</code>-এ সব Up দেখালে কাজ শেষ। প্রথমবার কয়েক মিনিট লাগে। বন্ধ করতে <code>docker compose down</code>, আবার চালু করতে <code>docker compose up -d</code> (ডেটা থেকে যায়)।</p>
+        </li>
+        <li class="reveal">
+          <h3>প্রথম অ্যাডমিন তৈরি করুন</h3>
+          <p><code>http://restaurant-pc:5173</code>-এ সাইন আপ করুন (যেমন ID <code>songkim</code>), তারপর সার্ভারে চালান:</p>
+<pre dir="ltr"><code>docker compose exec core-api /app/restaurant-core-api make-super-admin songkim</code></pre>
+          <p>নিশ্চিতকরণ দেখা গেলে পেজ রিফ্রেশ করুন। ওপরে <b>প্রধান অ্যাডমিন</b> মেনু আসবে। মালিক আর কর্মীদের এরপর স্ক্রিন থেকে যোগ করা হয়।</p>
+        </li>
+        <li class="reveal">
+          <h3>স্ক্রিনগুলো খুলুন</h3>
+          <div class="ports">
+            <p><b>ব্যবস্থাপনা ও কাউন্টার</b><code dir="ltr">http://restaurant-pc:5173</code></p>
+            <p><b>অতিথির অর্ডার (ট্যাবলেট, ফোন)</b><code dir="ltr">http://restaurant-pc:5174</code></p>
+            <p><b>রান্নাঘর</b><code dir="ltr">http://restaurant-pc:5175</code></p>
+            <p><b>এই পেজ</b><code dir="ltr">http://restaurant-pc:5176</code></p>
+          </div>
+          <p>ট্যাবলেটগুলো শুধু PC-র একই Wi-Fi-তে থাকলেই হবে। চালু হওয়ার সময় একবার ব্যাকআপ হয়, তারপর প্রতিদিন ভোর ৪টায়।</p>
+        </li>
+      </ol>
+
+      <div class="offline reveal">
+        <h3>ইন্টারনেট ছাড়াও চলে</h3>
+        <p><b>ইন্টারনেট আছে এমন PC-তে</b> ইমেজগুলো প্যাক করুন (প্রায় 220 MB)।</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env
+docker compose build
+docker compose pull db backup
+docker save $(docker compose config --images | sort -u) | gzip &gt; restaurant-images.tar.gz</code></pre>
+        <p><code>restaurant-images.tar.gz</code> আর <code>restaurant-docker-compose</code> ফোল্ডার USB-তে কপি করুন। তারপর <b>রেস্টুরেন্টের PC-তে</b> (Docker আগে থেকে ইনস্টল):</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+docker load -i restaurant-images.tar.gz
+docker compose up -d --no-build --pull never
+docker compose ps</code></pre>
+        <p>এরপর ওপরের ধাপ ৪ (প্রথম অ্যাডমিন তৈরি) করুন।</p>
+        <div class="can">
+          <p><b>অফলাইনে চলে</b>অর্ডার, লাইভ রান্নাঘর স্ক্রিন, পেমেন্ট রেকর্ড, স্টক, বিক্রি, কর্মী ও শিফট, অ্যাকাউন্ট ও অনুমতি, ব্যাকআপ</p>
+          <p><b>ইন্টারনেট লাগে</b>Google ও Naver লগইন, মেনুর YouTube ভিডিও, AI বিশ্লেষণের শর্টকাট, এই পেজের বাইরের লিংক</p>
+        </div>
+      </div>
+      <p class="note reveal">এই ইনস্টল পদ্ধতি ইন্টারনেটসহ এবং সম্পূর্ণ অফলাইনে, দুই অবস্থাতেই ৪৬টি ইন্টিগ্রেশন টেস্ট পাস করেছে। বিস্তারিত নির্দেশিকা সোর্সের <code>restaurant-docker-compose/INSTALL.md</code>-এ (কোরীয় ভাষায়)।</p>
+    </div>
+  </section>
+
+  <!-- 6. 기기 추천 -->
+  <section id="devices" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">ডিভাইস</p>
+      <h2 class="reveal">এর যেকোনো একটা ট্যাবলেটই যথেষ্ট।</h2>
+      <ul class="products">
+        <li class="reveal"><p class="tier">সাশ্রয়ী</p><h3>9–10" Android ট্যাবলেট</h3><p>ছোট টেবিলের জন্য। Wi-Fi মডেল, 64 GB-ই যথেষ্ট।</p></li>
+        <li class="reveal best"><p class="tier">প্রস্তাবিত</p><h3>11" Android ট্যাবলেট</h3><p>মেনুর ছবি স্পষ্ট দেখা যায়। স্থানীয় সার্ভিস আছে এমন ব্র্যান্ড বেছে নিন।</p></li>
+        <li class="reveal"><p class="tier">দীর্ঘস্থায়ী</p><h3>11" ট্যাবলেট, 8,000 mAh+</h3><p>বড় ব্যাটারি আর দীর্ঘ সময় আপডেট।</p></li>
+        <li class="reveal"><p class="tier">Apple</p><h3>iPad (11")</h3><p>আপনার রেস্টুরেন্টে আগে থেকেই iPad থাকলে।</p></li>
+      </ul>
+      <h3 class="sub reveal">পুরো দিন চালাতে</h3>
+      <p class="reveal">স্ক্রিন সবসময় চালু থাকলে শুধু ট্যাবলেটের ব্যাটারিতে ১২ ঘণ্টা চলে না। সবচেয়ে নিশ্চিত উপায় হলো <strong>টেবিলের নিচ দিয়ে চার্জিং কেবল লাগানো</strong>। ট্যাবলেটের ব্যাটারি সুরক্ষা (৮০–৮৫% পর্যন্ত চার্জ) চালু করলে সবসময় প্লাগে রাখা যায়। কেবল লাগানো না গেলে পাস-থ্রু চার্জিং সমর্থিত 20,000 mAh পাওয়ার ব্যাংক লাগান।</p>
+      <p class="note reveal">অফিশিয়াল, নিরাপত্তা-সনদপ্রাপ্ত ডিভাইস কিনুন। টেবিলের সংখ্যার চেয়ে এক-দুটি ট্যাবলেট বেশি রাখুন, যাতে নষ্ট হলে সঙ্গে সঙ্গে বদলানো যায়।</p>
+    </div>
+  </section>
+
+  <!-- 7. 목표 -->
+  <section class="sec dark goal">
+    <div class="wrap goal-grid">
+      <img class="goal-img reveal" src="../poster-songkims.jpg" alt="অ্যাপ্রন পরা এক মায়ের ছবি, হাত ভাঁজ করে হাসিমুখে আকাশের দিকে তাকিয়ে, পেছনে 엄마식당-এর সাইনবোর্ড আর বিশ্বের নানা শহর।" width="720" height="720" loading="lazy">
+      <div class="goal-text">
+        <p class="eyebrow reveal">আমাদের লক্ষ্য</p>
+        <p class="goal-line reveal">একদিন সরকার নিজেই এমন সিস্টেম চালাবে,</p>
+        <p class="goal-big reveal">যাতে ছোট ব্যবসায়ীদের<br>আর কখনো কাঁদতে না হয়।</p>
+        <p class="reveal"><a class="btn" href="#start">বিনামূল্যে শুরু করুন</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="132" height="48"></p>
+    <p>songkim’s 엄마식당 · ওপেন-সোর্স রেস্টুরেন্ট ব্যবস্থাপনা</p>
+    <p>পণ্যের নাম তাদের মালিকদের ট্রেডমার্ক; এই পেজ তাদের সঙ্গে যুক্ত নয়। কোরীয় ভাষায় 엄마식당 মানে “মায়ের রেস্টুরেন্ট”। ওপরের গল্পটি নির্মাতাদের নিজেদের জীবনে ঘটেছে।</p>
+  </div>
+</footer>
+</body>
+</html>

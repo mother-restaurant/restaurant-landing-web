@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="id" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>songkim’s 엄마식당 · Manajemen restoran serba ada, dibuat untuk Ibu</title>
+<meta name="description" content="Pesanan, dapur, karyawan, stok, dan penjualan di satu tempat. Software restoran gratis dan open source, tanpa biaya bulanan dan tanpa denda pembatalan.">
+<meta name="theme-color" content="#fff8ee">
+<meta name="author" content="songkim">
+<!-- 이 파일은 i18n/build.py 가 만든다. 직접 고치지 말고 i18n/template.html 과 i18n/<언어>.json 을 고친 뒤 다시 만든다. -->
+<!-- 공유 미리보기. 도메인이 정해지면 og:image 를 https://도메인/... 전체 주소로 바꾼다 -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="songkim’s 엄마식당">
+<meta property="og:title" content="songkim’s 엄마식당 · Manajemen restoran gratis dan open source">
+<meta property="og:description" content="Sistem serba ada yang dibuat untuk Ibu. Kini open source, untuk semua.">
+<meta property="og:image" content="../og-songkims.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta name="twitter:card" content="summary">
+<link rel="alternate" hreflang="ko" href="../">
+<link rel="alternate" hreflang="en" href="../en/">
+<link rel="alternate" hreflang="zh" href="../zh/">
+<link rel="alternate" hreflang="es" href="../es/">
+<link rel="alternate" hreflang="hi" href="../hi/">
+<link rel="alternate" hreflang="ar" href="../ar/">
+<link rel="alternate" hreflang="fr" href="../fr/">
+<link rel="alternate" hreflang="pt" href="../pt/">
+<link rel="alternate" hreflang="ru" href="../ru/">
+<link rel="alternate" hreflang="id" href="../id/">
+<link rel="alternate" hreflang="bn" href="../bn/">
+<link rel="alternate" hreflang="ur" href="../ur/">
+<link rel="alternate" hreflang="de" href="../de/">
+<link rel="alternate" hreflang="ja" href="../ja/">
+<link rel="alternate" hreflang="vi" href="../vi/">
+<link rel="alternate" hreflang="x-default" href="../">
+<link rel="icon" href="../mark-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="../mark-180.png">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="110" height="40"></a>
+    <nav aria-label="Bagian">
+      <a href="#allinone">Fitur</a>
+      <a href="#price">Biaya</a>
+      <a href="#devices">Perangkat</a>
+      <details class="lang"><summary aria-label="Ganti bahasa"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M2.5 12h19M12 2.5c2.6 2.8 3.9 6 3.9 9.5s-1.3 6.7-3.9 9.5c-2.6-2.8-3.9-6-3.9-9.5s1.3-6.7 3.9-9.5z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span>Bahasa Indonesia</span></summary><ul><li><a href="../" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../zh/" hreflang="zh" lang="zh">中文</a></li><li><a href="../es/" hreflang="es" lang="es">Español</a></li><li><a href="../hi/" hreflang="hi" lang="hi">हिन्दी</a></li><li><a href="../ar/" hreflang="ar" lang="ar">العربية</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../pt/" hreflang="pt" lang="pt">Português</a></li><li><a href="../ru/" hreflang="ru" lang="ru">Русский</a></li><li><a href="../id/" hreflang="id" lang="id" aria-current="page">Bahasa Indonesia</a></li><li><a href="../bn/" hreflang="bn" lang="bn">বাংলা</a></li><li><a href="../ur/" hreflang="ur" lang="ur">اردو</a></li><li><a href="../de/" hreflang="de" lang="de">Deutsch</a></li><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../vi/" hreflang="vi" lang="vi">Tiếng Việt</a></li></ul></details>
+      <a class="nav-cta" href="#start">Mulai</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 1. 첫 화면 -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">songkim’s 엄마식당 · Gratis · Open source</p>
+      <h1><span class="line">Dibuat untuk Ibu.</span><span class="line">Manajemen restoran, serba ada.</span></h1>
+      <p class="hero-sub">Kini <strong>open source</strong>, untuk semua.</p>
+      <figure class="intro">
+        <video src="../intro.mp4" poster="../intro-poster.jpg" autoplay muted loop playsinline preload="metadata"
+               aria-label="Video 44 detik: janji 40.000 won per bulan, denda pembatalan jutaan won, dan sistem gratis yang dibuat untuk Ibu"></video>
+        <img class="intro-still" src="../intro-poster.jpg" alt="" width="1280" height="720">
+      </figure>
+      <p class="video-note">Video berbahasa Korea. Ceritanya berlanjut di bawah.</p>
+      <p class="scroll-hint" aria-hidden="true">Gulir untuk membaca ceritanya<span class="chev"></span></p>
+    </div>
+  </section>
+
+  <!-- 2. 이야기 (스크롤하면 장면이 넘어감) -->
+  <section class="story" aria-label="Kenapa kami membuatnya">
+    <div class="stage" aria-hidden="true">
+      <div class="dim"></div>
+      <svg class="tear" viewBox="0 0 40 60"><path d="M20 2C20 2 4 26 4 38a16 16 0 0 0 32 0C36 26 20 2 20 2z"/></svg>
+      <div class="ripple"></div>
+    </div>
+
+    <div class="beats">
+      <article class="beat">
+        <p class="kicker">Korea, hari restoran dibuka</p>
+        <p class="say">“Cuma <mark>40.000 won</mark> sebulan.”</p>
+        <p class="small">Kami percaya, lalu menyewa sistem pemesanan.</p>
+      </article>
+
+      <article class="beat">
+        <p class="kicker">Beberapa bulan kemudian</p>
+        <p class="say">Usaha mulai sulit.</p>
+        <p class="small">Untuk memangkas setidaknya satu tagihan bulanan, kami menelepon untuk berhenti.</p>
+      </article>
+
+      <article class="beat beat-shock">
+        <p class="kicker">Jawabannya</p>
+        <p class="huge"><span class="strike">40.000 won sebulan</span><br><span class="red">Jutaan won</span></p>
+        <p class="small">Sebanyak itu yang harus dibayar untuk berhenti.</p>
+      </article>
+
+      <article class="beat">
+        <p class="say">Pelaku usaha kecil<br><strong>tidak punya pilihan.</strong></p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="kicker">Maka</p>
+        <p class="say">Kami membuatnya sendiri.<br>Untuk Ibu.</p>
+        <p class="small">Pesanan, stok, penjualan, dan karyawan. Disempurnakan lewat pemakaian setiap hari di restoran kami sendiri.</p>
+      </article>
+
+      <article class="beat beat-turn">
+        <p class="say">Dan sekarang,<br><strong class="warm">terbuka untuk semua.</strong></p>
+        <p class="small">Tanpa biaya bulanan. Tanpa denda. Tanpa kontrak.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 3. 올인원 -->
+  <section id="allinone" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Serba ada</p>
+      <h2 class="reveal">Dari pesanan sampai gaji,<br>satu program.</h2>
+      <ul class="cards">
+        <li class="reveal">
+          <div class="mock m-order" aria-hidden="true" dir="ltr">
+            <div class="tab"><div class="tiles"><i></i><i class="hit"></i><i></i><i></i></div><b class="cta">Pesan</b></div>
+            <span class="tap"></span><span class="ok">✓ Terpesan</span>
+          </div>
+          <span class="num">01</span><h3>Sistem pemesanan</h3><p>Tamu memesan lewat tablet di meja atau memindai kode QR dengan ponsel. Lengkap dengan foto dan video menu.</p></li>
+        <li class="reveal">
+          <div class="mock m-kds" aria-hidden="true" dir="ltr">
+            <div class="tk new"><b>#3</b><span>Sup kimchi 2</span><em>Baru</em></div>
+            <div class="tk cook"><b>#7</b><span>Babi pedas 1</span><em>Dimasak</em></div>
+            <div class="tk done"><b>#1</b><span>Sup tauco 1</span><em>Selesai</em></div>
+          </div>
+          <span class="num">02</span><h3>Layar dapur</h3><p>Pesanan langsung muncul. Tandai tiap menu: dimasak, selesai, disajikan.</p></li>
+        <li class="reveal">
+          <div class="mock m-pay" aria-hidden="true" dir="ltr">
+            <div class="bill"><span class="half l">Kartu 24.000</span><span class="half r">Tunai 24.000</span></div>
+            <div class="tables"><i></i><i class="free"></i><i></i><i></i><i></i><i class="busy"></i></div>
+          </div>
+          <span class="num">03</span><h3>Kasir & pembayaran</h3><p>Bayar terpisah, kosongkan meja, dan reservasi dari satu layar kasir.</p></li>
+        <li class="reveal">
+          <div class="mock m-stock" aria-hidden="true" dir="ltr">
+            <div class="row"><span>Daging</span><div class="gauge"><i></i></div><span class="cnt"><span class="roll"><b>12</b><b>11</b><b>10</b><b>9</b><b>12</b></span></span></div>
+            <div class="row"><span>Tahu</span><div class="gauge g2"><i></i></div><span class="cnt">8</span></div>
+            <p class="minus">−1 otomatis</p>
+          </div>
+          <span class="num">04</span><h3>Stok</h3><p>Dipotong otomatis sesuai resep setiap terjual, dan dikembalikan otomatis jika dibatalkan.</p></li>
+        <li class="reveal">
+          <div class="mock m-staff" aria-hidden="true" dir="ltr">
+            <div class="who"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+            <div class="cal"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <span class="num">05</span><h3>Karyawan</h3><p>Hak akses, catatan kerja, dan gaji. Tiap orang hanya melihat menu yang ia perlukan.</p></li>
+        <li class="reveal">
+          <div class="mock m-sales" aria-hidden="true" dir="ltr">
+            <div class="bars"><i style="--h:38%"></i><i style="--h:52%"></i><i style="--h:45%"></i><i style="--h:68%"></i><i style="--h:60%"></i><i style="--h:84%"></i><i style="--h:96%"></i></div>
+            <span class="up">▲ 12%</span>
+          </div>
+          <span class="num">06</span><h3>Penjualan & pengeluaran</h3><p>Penjualan dan laba harian, mingguan, bulanan, tahunan, menu terlaris, dan penjualan per jam dalam sekali lihat.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3-1. 실제 화면 (CSS 탭, JS 없음) -->
+  <section id="screens" class="sec dark showcase">
+    <div class="wrap">
+      <p class="eyebrow reveal">Layar asli</p>
+      <h2 class="reveal">Layar yang dipakai setiap hari,<br>apa adanya.</h2>
+      <div class="shots reveal">
+        <input type="radio" name="shot" id="s1" class="sr"><input type="radio" name="shot" id="s2" class="sr" checked><input type="radio" name="shot" id="s3" class="sr"><input type="radio" name="shot" id="s4" class="sr"><input type="radio" name="shot" id="s5" class="sr"><input type="radio" name="shot" id="s6" class="sr">
+        <div class="shot-tabs" role="presentation"><label for="s1">Pesanan tamu</label><label for="s2">Dapur</label><label for="s3">Kasir</label><label for="s4">Stok</label><label for="s5">Jadwal kerja</label><label for="s6">Penjualan</label></div>
+        <div class="frame">
+          <div class="frame-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+          <figure class="pane p1"><img src="../shots/01-order.webp" alt="Pesanan tamu (data demo)" width="1440" height="900" loading="lazy"><figcaption>Tamu memesan langsung di tablet meja.</figcaption></figure>
+          <figure class="pane p2"><img src="../shots/02-kitchen.webp" alt="Dapur (data demo)" width="1440" height="900" loading="lazy"><figcaption>Baru → dimasak → siap disajikan. Sekali ketuk lanjut.</figcaption></figure>
+          <figure class="pane p3"><img src="../shots/03-counter.webp" alt="Kasir (data demo)" width="1440" height="900" loading="lazy"><figcaption>Sesuai denah restoran. Tiap meja menampilkan jumlah dan waktu.</figcaption></figure>
+          <figure class="pane p4"><img src="../shots/04-stock.webp" alt="Stok (data demo)" width="1440" height="900" loading="lazy"><figcaption>Dipotong setiap terjual, dan memberi tahu bahan yang perlu dipesan.</figcaption></figure>
+          <figure class="pane p5"><img src="../shots/05-staff.webp" alt="Jadwal kerja (data demo)" width="1440" height="900" loading="lazy"><figcaption>Jadwal mingguan dan biaya tenaga kerja dalam satu layar.</figcaption></figure>
+          <figure class="pane p6"><img src="../shots/06-sales.webp" alt="Penjualan (data demo)" width="1440" height="900" loading="lazy"><figcaption>Tren penjualan, pengeluaran, laba, dan angka hari ini.</figcaption></figure>
+        </div>
+      </div>
+      <p class="note center reveal">Tangkapan layar memakai data demo.</p>
+    </div>
+  </section>
+
+  <!-- 4. 간단한 구성 -->
+  <section id="easy" class="sec cream">
+    <div class="wrap">
+      <p class="eyebrow reveal">Mudah untuk mulai</p>
+      <h2 class="reveal">Beli satu tablet,<br>sambungkan ke PC, <span class="warm">selesai.</span></h2>
+      <div class="flow reveal" aria-label="Tablet dan PC di Wi-Fi yang sama">
+        <div class="node">
+          <svg viewBox="0 0 64 80" aria-hidden="true"><rect x="4" y="4" width="56" height="72" rx="8"/><rect x="12" y="14" width="40" height="48" rx="2" class="fill"/><circle cx="32" cy="69" r="2.5"/></svg>
+          <b>Tablet meja</b><span>Tamu memesan</span>
+        </div>
+        <div class="wire"><span>Wi-Fi restoran</span></div>
+        <div class="node">
+          <svg viewBox="0 0 80 72" aria-hidden="true"><rect x="4" y="4" width="72" height="46" rx="4"/><rect x="11" y="11" width="58" height="32" rx="1" class="fill"/><path d="M30 50l-4 14h28l-4-14M20 66h40"/></svg>
+          <b>Satu PC di restoran</b><span>Kasir · Dapur · Manajemen</span>
+        </div>
+      </div>
+      <p class="center small reveal">Tanpa terminal khusus yang mahal, tanpa pemasangan, tanpa janji temu sales.</p>
+    </div>
+  </section>
+
+  <!-- 5. 비용 -->
+  <section id="price" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Berapa biayanya?</p>
+      <p class="zero reveal" dir="ltr"><span>Rp</span>0</p>
+      <h2 class="reveal center">Gratis. Sungguh.</h2>
+      <div class="compare reveal">
+        <table>
+          <thead><tr><th></th><th>Sistem pesanan sewa pada umumnya</th><th class="us">엄마식당</th></tr></thead>
+          <tbody>
+            <tr><th>Biaya bulanan</th><td>Tiap bulan</td><td class="us">Rp 0</td></tr>
+            <tr><th>Kontrak & denda</th><td>Tergantung kontrak</td><td class="us">Tidak ada</td></tr>
+            <tr><th>Perangkat</th><td>Terminal vendor</td><td class="us">Tablet apa saja</td></tr>
+            <tr><th>Data penjualan Anda</th><td>Di server mereka</td><td class="us">Di PC Anda</td></tr>
+            <tr><th>Kalau mau berhenti</th><td>Proses pembatalan</td><td class="us">Tinggal matikan</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="two" id="start">
+        <div class="plan reveal">
+          <p class="tag">Pasang sendiri</p>
+          <p class="price">Gratis</p>
+          <p>Dipasang di PC restoran Anda. Semua langkahnya terbuka.</p>
+          <ol class="steps">
+            <li>Pasang Docker di PC</li>
+            <li>Buat file pengaturan (kunci dibuat otomatis)</li>
+            <li><code>docker compose up -d --build</code></li>
+            <li>Buka alamat meja di setiap tablet</li>
+          </ol>
+          <p><a class="more" href="#install">Lihat panduan pemasangan lengkap →</a></p>
+        </div>
+        <div class="plan plan-pick reveal">
+          <p class="tag">Kami hosting-kan</p>
+          <p class="price">Hanya biaya hosting</p>
+          <p>Kalau pemasangan sulit, kami siapkan untuk Anda. Anda hanya bayar server, bukan software-nya.</p>
+          <ul class="ticks">
+            <li>Tanpa kontrak, bisa berhenti kapan saja</li>
+            <li>Ambil semua data kapan saja</li>
+            <li>Nanti bisa pindah ke pemasangan sendiri</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5-1. 설치 방법 -->
+  <section id="install" class="sec cream">
+    <div class="wrap narrow">
+      <p class="eyebrow reveal">Pasang dengan Docker Compose</p>
+      <h2 class="reveal">Beberapa perintah saja,<br>langsung jalan di PC Anda.</h2>
+
+      <p class="install-lead reveal">Jalankan perintah di terminal Linux (atau WSL di Windows). Yang dibutuhkan: Docker, Docker Compose (v2), dan <code>openssl</code>.</p>
+      <ol class="install">
+        <li class="reveal">
+          <h3>Pasang Docker</h3>
+          <p>Pasang Docker Desktop (Windows, Mac) atau Docker Engine (Linux) di PC restoran.</p>
+        </li>
+        <li class="reveal">
+          <h3>Buat file pengaturan</h3>
+          <p>Kata sandi database dan kunci rahasia dibuat otomatis.</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env</code></pre>
+          <p>Simpan salinan <code>.env</code>. Tanpa file itu, database tidak bisa disambungkan lagi.</p>
+        </li>
+        <li class="reveal">
+          <h3>Bangun dan jalankan</h3>
+<pre dir="ltr"><code>docker compose up -d --build
+docker compose ps</code></pre>
+          <p>Jika semuanya Up di <code>docker compose ps</code>, berarti berhasil. Pertama kali butuh beberapa menit. Hentikan dengan <code>docker compose down</code>, jalankan lagi dengan <code>docker compose up -d</code> (data tetap ada).</p>
+        </li>
+        <li class="reveal">
+          <h3>Buat admin pertama</h3>
+          <p>Daftar di <code>http://pc-restoran:5173</code> (misalnya dengan ID <code>songkim</code>), lalu di server jalankan:</p>
+<pre dir="ltr"><code>docker compose exec core-api /app/restaurant-core-api make-super-admin songkim</code></pre>
+          <p>Setelah muncul konfirmasi, muat ulang halaman. Menu <b>admin utama</b> akan muncul di atas. Pemilik dan karyawan ditambahkan dari layar setelah itu.</p>
+        </li>
+        <li class="reveal">
+          <h3>Buka layar-layarnya</h3>
+          <div class="ports">
+            <p><b>Manajemen & kasir</b><code dir="ltr">http://pc-restoran:5173</code></p>
+            <p><b>Pesanan tamu (tablet, ponsel)</b><code dir="ltr">http://pc-restoran:5174</code></p>
+            <p><b>Dapur</b><code dir="ltr">http://pc-restoran:5175</code></p>
+            <p><b>Halaman ini</b><code dir="ltr">http://pc-restoran:5176</code></p>
+          </div>
+          <p>Tablet cukup terhubung ke Wi-Fi yang sama dengan PC. Cadangan dibuat saat dinyalakan, lalu setiap hari pukul 04.00.</p>
+        </li>
+      </ol>
+
+      <div class="offline reveal">
+        <h3>Bisa juga tanpa internet</h3>
+        <p><b>Di PC yang terhubung internet</b>, bundel image-nya (sekitar 220 MB).</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+cp .env.example .env
+sed -i "s/^JWT_SECRET=.*/JWT_SECRET=$(openssl rand -hex 32)/; s/^DB_PASSWORD=.*/DB_PASSWORD=$(openssl rand -hex 16)/" .env
+docker compose build
+docker compose pull db backup
+docker save $(docker compose config --images | sort -u) | gzip &gt; restaurant-images.tar.gz</code></pre>
+        <p>Salin <code>restaurant-images.tar.gz</code> dan folder <code>restaurant-docker-compose</code> ke USB. Lalu <b>di PC restoran</b> (Docker sudah terpasang):</p>
+<pre dir="ltr"><code>cd restaurant-docker-compose
+docker load -i restaurant-images.tar.gz
+docker compose up -d --no-build --pull never
+docker compose ps</code></pre>
+        <p>Kemudian lakukan langkah 4 (buat admin pertama).</p>
+        <div class="can">
+          <p><b>Bisa offline</b>Pesanan, layar dapur real-time, catatan pembayaran, stok, penjualan, karyawan dan shift, akun dan hak akses, cadangan</p>
+          <p><b>Perlu internet</b>Login Google dan Naver, video YouTube di menu, pintasan analisis AI, tautan luar di halaman ini</p>
+        </div>
+      </div>
+      <p class="note reveal">Cara pemasangan ini lulus 46 uji integrasi, baik dengan internet maupun sepenuhnya offline. Panduan lengkap ada di <code>restaurant-docker-compose/INSTALL.md</code> pada kode sumber (berbahasa Korea).</p>
+    </div>
+  </section>
+
+  <!-- 6. 기기 추천 -->
+  <section id="devices" class="sec light">
+    <div class="wrap">
+      <p class="eyebrow reveal">Perangkat</p>
+      <h2 class="reveal">Tablet seperti ini sudah cukup.</h2>
+      <ul class="products">
+        <li class="reveal"><p class="tier">Hemat</p><h3>Tablet Android 9–10"</h3><p>Cocok untuk meja kecil. Model Wi-Fi, 64 GB cukup.</p></li>
+        <li class="reveal best"><p class="tier">Disarankan</p><h3>Tablet Android 11"</h3><p>Foto menu terlihat jelas. Pilih merek dengan servis lokal.</p></li>
+        <li class="reveal"><p class="tier">Awet</p><h3>Tablet 11", baterai 8.000 mAh+</h3><p>Baterai lebih besar dan pembaruan lebih lama.</p></li>
+        <li class="reveal"><p class="tier">Apple</p><h3>iPad (11")</h3><p>Kalau restoran Anda sudah memakai iPad.</p></li>
+      </ul>
+      <h3 class="sub reveal">Supaya tahan seharian</h3>
+      <p class="reveal">Dengan layar yang selalu menyala, tablet saja tidak akan tahan 12 jam. Cara paling pasti adalah <strong>menarik kabel cas di bawah meja</strong>. Aktifkan perlindungan baterai (isi sampai 80–85%) agar aman dicolok terus. Kalau kabel tidak memungkinkan, pasang power bank 20.000 mAh yang mendukung pass-through.</p>
+      <p class="note reveal">Beli perangkat resmi yang bersertifikat keamanan. Siapkan satu atau dua tablet cadangan agar bisa langsung diganti jika rusak.</p>
+    </div>
+  </section>
+
+  <!-- 7. 목표 -->
+  <section class="sec dark goal">
+    <div class="wrap goal-grid">
+      <img class="goal-img reveal" src="../poster-songkims.jpg" alt="Lukisan seorang ibu bercelemek, bersedekap, tersenyum menatap langit, dengan papan nama 엄마식당 dan kota-kota dunia di belakangnya." width="720" height="720" loading="lazy">
+      <div class="goal-text">
+        <p class="eyebrow reveal">Tujuan kami</p>
+        <p class="goal-line reveal">Semoga suatu hari pemerintah sendiri menjalankan sistem seperti ini,</p>
+        <p class="goal-big reveal">agar pelaku usaha kecil<br>tak perlu menangis lagi.</p>
+        <p class="reveal"><a class="btn" href="#start">Mulai gratis</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><img src="../logo-songkims.png" alt="songkim’s 엄마식당" width="132" height="48"></p>
+    <p>songkim’s 엄마식당 · Manajemen restoran open source</p>
+    <p>Nama produk adalah merek dagang pemiliknya; halaman ini tidak berafiliasi dengan mereka. 엄마식당 berarti “restoran Ibu” dalam bahasa Korea. Kisah di atas dialami sendiri oleh pembuatnya.</p>
+  </div>
+</footer>
+</body>
+</html>
