@@ -1,0 +1,11 @@
+# 엄마식당 landing-web: main 에 push → 이미지 jeju-landing-web 빌드 → jeju-nxver-com-state 의 overlays/prod 태그 갱신
+branches: [main]
+steps:
+  - name: image
+    build:
+      context: .
+      image: jeju-landing-web
+    timeout: 30
+release:
+  repo: jeju-nxver-com-state
+  paths: [overlays/prod]
