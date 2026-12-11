@@ -256,6 +256,7 @@ code { background: var(--cream); border-radius: 6px; padding: 2px 7px; font-size
 .foot { background: var(--paper); color: var(--muted); font-size: .85rem; padding: 36px 0 48px; border-top: 1px solid var(--line); }
 .foot img { display: block; height: 48px; width: auto; }
 .foot p { margin: 4px 0; }
+.foot .disclaimer { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); font-size: .75rem; line-height: 1.6; opacity: .85; max-width: 72ch; }
 
 @media (max-width: 560px) {
   nav a:not(.nav-cta) { display: none; }

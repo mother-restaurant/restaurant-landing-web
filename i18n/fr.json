@@ -179,5 +179,6 @@
   "g_big": "pour qu’aucun petit commerçant<br>n’ait plus à pleurer.",
   "g_btn": "Commencer gratuitement",
   "ft_tag": "Gestion de restaurant open source",
-  "ft_legal": "Les noms de produits sont des marques de leurs propriétaires ; cette page n’est pas affiliée à eux. 엄마식당 signifie « le restaurant de maman » en coréen. L’histoire ci-dessus est arrivée à ceux qui l’ont créé."
+  "ft_legal": "Les noms de produits sont des marques de leurs propriétaires ; cette page n’est pas affiliée à eux. 엄마식당 signifie « le restaurant de maman » en coréen. L’histoire ci-dessus est arrivée à ceux qui l’ont créé.",
+  "ft_disclaimer": "엄마식당 est un logiciel libre et gratuit distribué sous Apache License 2.0. Il est fourni « EN L’ÉTAT », sans garantie ni condition d’aucune sorte, expresse ou implicite. Les développeurs ne sont pas responsables des dommages résultant de son utilisation. La sauvegarde et la sécurité des données relèvent de la responsabilité de l’utilisateur."
 }

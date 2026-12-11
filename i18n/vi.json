@@ -179,5 +179,6 @@
   "g_big": "để tiểu thương<br>không còn phải rơi nước mắt.",
   "g_btn": "Bắt đầu miễn phí",
   "ft_tag": "Phần mềm quản lý nhà hàng mã nguồn mở",
-  "ft_legal": "Tên sản phẩm là nhãn hiệu của chủ sở hữu; trang này không liên quan đến họ. 엄마식당 trong tiếng Hàn nghĩa là “quán ăn của mẹ”. Câu chuyện trên là trải nghiệm thật của những người làm ra nó."
+  "ft_legal": "Tên sản phẩm là nhãn hiệu của chủ sở hữu; trang này không liên quan đến họ. 엄마식당 trong tiếng Hàn nghĩa là “quán ăn của mẹ”. Câu chuyện trên là trải nghiệm thật của những người làm ra nó.",
+  "ft_disclaimer": "엄마식당 là phần mềm mã nguồn mở miễn phí được phân phối theo Apache License 2.0. Phần mềm được cung cấp “NGUYÊN TRẠNG”, không kèm bất kỳ bảo đảm hay điều kiện nào, dù rõ ràng hay ngụ ý. Nhà phát triển không chịu trách nhiệm cho bất kỳ thiệt hại nào phát sinh từ việc sử dụng. Việc sao lưu dữ liệu và quản lý bảo mật là trách nhiệm của người dùng."
 }
